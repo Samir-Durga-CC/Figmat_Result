@@ -1,0 +1,6 @@
+"Frame 1321315658" — 552x146 (auto-generated from measured geometry)
+======================================================================
+- Frame 1321315658 (FRAME) 552x146 @ (?,?) [column, gap:25, align:MIN/MIN]
+  - Frame 1321315620 (FRAME) 112x37 @ (?,?) [row, gap:10, align:CENTER/CENTER]
+    - 20 Decors (TEXT) 72x17 @ (?,?) "20 Decors"
+  - Authentic wood-inspired surfaces that capture the warmth, texture, and natural character of timber with refined precision. (TEXT) 552x84 @ (?,?) "Authentic wood-inspired surfaces that ca…"

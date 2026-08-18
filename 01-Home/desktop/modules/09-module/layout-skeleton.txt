@@ -1,0 +1,28 @@
+"Frame 1321315722" — 1920x462 (auto-generated from measured geometry)
+======================================================================
+- Frame 1321315722 (FRAME) 1920x462 @ (?,?) [column, gap:10, align:MIN/MIN]
+  - Frame 1321315723 (FRAME) 1920x262 @ (?,?) [column, gap:60, align:MIN/CENTER]
+    - Our Trusted Suppliers (TEXT) 1920x52 @ (?,?) "Our Trusted Suppliers"
+    - Frame 1321315649 (FRAME) 1920x150 @ (?,?) [row, gap:24, align:CENTER/CENTER]
+      - Frame 1321315648 (FRAME) 230x150 @ (?,?)
+        - image 75 (RECTANGLE) 160x34 @ (?,?)
+      - Frame 1321315649 (FRAME) 230x150 @ (?,?)
+        - image 76 (RECTANGLE) 126x79 @ (?,?)
+      - Frame 1321315650 (FRAME) 230x150 @ (?,?)
+        - image 77 (RECTANGLE) 156x64 @ (?,?)
+      - Frame 1321315651 (FRAME) 230x150 @ (?,?)
+        - image 78 (RECTANGLE) 118x74 @ (?,?)
+      - Frame 1321315647 (FRAME) 230x150 @ (?,?)
+        - image 74 (RECTANGLE) 130x90 @ (?,?)
+      - Frame 1321315654 (FRAME) 230x150 @ (?,?)
+        - image 79 (RECTANGLE) 111x62 @ (?,?)
+      - Frame 1321315652 (FRAME) 230x150 @ (?,?)
+        - image 80 (RECTANGLE) 166x69 @ (?,?)
+      - Frame 1321315655 (FRAME) 230x150 @ (?,?)
+        - image 82 (RECTANGLE) 170x64 @ (?,?)
+      - Frame 1321315653 (FRAME) 230x150 @ (?,?)
+        - image 81 (RECTANGLE) 90x82 @ (?,?)
+      - Frame 1321315656 (FRAME) 230x150 @ (?,?)
+        - image 83 (RECTANGLE) 138x69 @ (?,?)
+      - Frame 1321315657 (FRAME) 230x150 @ (?,?)
+        - image 84 (RECTANGLE) 143x54 @ (?,?)

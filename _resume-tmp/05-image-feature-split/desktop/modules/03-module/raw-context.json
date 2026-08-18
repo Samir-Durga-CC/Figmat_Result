@@ -1,0 +1,125 @@
+{
+  "id": "I184:740;86:305",
+  "name": "Frame 1321315657",
+  "type": "FRAME",
+  "x": 1686,
+  "y": 140,
+  "width": 174,
+  "height": 522,
+  "absoluteX": -247,
+  "absoluteY": 4410,
+  "layoutMode": "VERTICAL",
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "MIN",
+  "layoutPositioning": "AUTO",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "HUG",
+  "itemSpacing": 30,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "children": [
+    {
+      "id": "I184:740;86:306",
+      "name": "Rectangle 1492",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": 0,
+      "width": 174,
+      "height": 108,
+      "absoluteX": -247,
+      "absoluteY": 4410,
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "fill": "fill_l96fne",
+      "stroke": "stroke_186jm0l",
+      "strokeWeight": 6,
+      "strokeAlign": "INSIDE"
+    },
+    {
+      "id": "I184:740;86:307",
+      "name": "Rectangle 1490",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": 138,
+      "width": 174,
+      "height": 108,
+      "absoluteX": -247,
+      "absoluteY": 4548,
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "fill": "fill_oc8i04"
+    },
+    {
+      "id": "I184:740;86:308",
+      "name": "Rectangle 1491",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": 276,
+      "width": 174,
+      "height": 108,
+      "absoluteX": -247,
+      "absoluteY": 4686,
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "fill": "fill_lmtne"
+    },
+    {
+      "id": "I184:740;86:309",
+      "name": "Rectangle 1493",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": 414,
+      "width": 174,
+      "height": 108,
+      "absoluteX": -247,
+      "absoluteY": 4824,
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "fill": "fill_pw40jb"
+    }
+  ],
+  "globalVars": {
+    "styles": {
+      "fill_l96fne": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "c93c38acb456e54ea5e34634d9d405ce7f7aa788"
+        }
+      ],
+      "stroke_186jm0l": [
+        {
+          "type": "SOLID",
+          "color": "#40D8E6"
+        }
+      ],
+      "fill_oc8i04": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "20512b7893dc8036c73cf9ae4b67d93f3a17469c"
+        }
+      ],
+      "fill_lmtne": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "599c3150488b3976c1b8afb69f09de4bb612a0cf"
+        }
+      ],
+      "fill_pw40jb": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "8eb4ff18c3433e6010a0c9ba0bbf9faec4b453c7"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "moduleName": "Stats / Trust Bar",
+  "nodeId": "35:1987",
+  "figmaLink": "https://www.figma.com/design/mCgliqKAfeWfnM91gCCvRs/Airolam--Copy-?node-id=35-1987",
+  "dimensions": { "width": 1920, "height": 730 },
+  "background": {
+    "type": "SOLID + PATTERN overlay (no photo asset)",
+    "solidColor": "#FFFFFF",
+    "note": "Background is a white fill with a subtle raw vector/pattern texture overlay (Figma type PATTERN) rather than a raster photo. No separate source image node found — likely a generated/vector texture, not needed as a webp asset. Recreate in code with a light SVG/CSS noise pattern or omit."
+  },
+  "textContent": [
+    {
+      "role": "eyebrow-badge",
+      "text": "Made for Europe",
+      "font": { "family": "Montserrat", "style": "SemiBold", "size": 14, "textCase": "TITLE" },
+      "color": "#0081C5",
+      "container": { "cornerRadius": 110, "fill": "#FFFFFF8A (54% white)", "stroke": "1px #0081C5", "backgroundBlur": 4 }
+    },
+    {
+      "role": "body-copy",
+      "text": "A laminate is only ever as quiet as the room it serves. Ours are built for European silence. Every Airolam decor is developed against the architectural language of European interiors; Polish oak, Italian travertine, German engineered lines. We scan, sample, and finish every surface to ensure lasting quality and performance for years to come. Our European service hub holds inventory close to project sites, with sample dispatch in 5-7 working days and full technical support in English, Polish and German.",
+      "font": { "family": "Montserrat", "style": "Medium", "size": 24, "lineHeight": "34px" },
+      "color": "#101010"
+    },
+    {
+      "role": "section-label",
+      "text": "Global Networks",
+      "font": { "family": "Montserrat", "style": "SemiBold", "size": 14, "textCase": "TITLE" },
+      "color": "#4E5462",
+      "container": { "cornerRadius": 110, "fill": "#FFFFFF8A", "stroke": "1px #4E5462", "backgroundBlur": 4 },
+      "layout": "centered between two horizontal divider lines"
+    }
+  ],
+  "statsRow": {
+    "note": "There are two stat-row versions in Figma: an OLDER hidden variant (visible=false, node 42:226 with 5 stats: 14/Year, 2008/Established, 12+/company depots, 5K/dealers, 100+/authorized distributors) and the CURRENT visible variant (node 2523:5642) below. Use the visible one.",
+    "activeNodeId": "2523:5642",
+    "items": [
+      { "value": "18", "label": "Years of experience" },
+      { "value": "600+", "label": "Decors in active library" },
+      { "value": "12+", "label": "Company Depot" },
+      { "value": "5K", "label": "Trusted Dealers" },
+      { "value": "100+", "label": "Authorised Distributors" }
+    ],
+    "valueStyle": { "fontFamily": "Montserrat", "fontStyle": "SemiBold", "fontSize": 85, "textCase": "UPPER", "color": "#FFFFFF fill with #6E6E6E 1.5px outside stroke (outlined/hollow number effect)" },
+    "labelStyle": { "fontFamily": "Montserrat", "fontStyle": "SemiBold", "fontSize": 16, "textCase": "UPPER", "color": "#000000" },
+    "divider": "1.5px #767676 vertical line at 50% opacity between each stat"
+  },
+  "layout": "Centered column, 230px horizontal padding, 100px vertical padding. Top: badge + 2-column (badge/paragraph) row. Bottom: 'Global Networks' label with dividers, then 5-across stat counter row."
+}

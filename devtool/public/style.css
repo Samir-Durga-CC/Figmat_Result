@@ -1,0 +1,344 @@
+/* ============================================================
+   Airolam Design Inspector
+   Token system:
+   bg canvas      #0B0D10
+   bg panel       #14171B
+   bg raised      #191D22
+   border hair    #23272D
+   text primary   #E8EAED
+   text muted     #8B93A0
+   text faint     #565D68
+   accent (brand) #1874B4 -> #0081C5 (Airolam blue, gradient)
+   accent soft bg  rgba(24,116,180,.12)
+   ok / copied    #4ADE80
+   display face   'Fraunces' (used sparingly, headings only)
+   ui face        'Inter'
+   mono face      'IBM Plex Mono' (data cells, code, paths)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root{
+  --bg: #0B0D10;
+  --panel: #14171B;
+  --raised: #191D22;
+  --raised-hover: #1F242B;
+  --border: #23272D;
+  --border-soft: #1B1F24;
+  --text: #E8EAED;
+  --muted: #8B93A0;
+  --faint: #565D68;
+  --accent: #1874B4;
+  --accent-2: #0081C5;
+  --accent-soft: rgba(24,116,180,.14);
+  --accent-border: rgba(24,116,180,.4);
+  --ok: #4ADE80;
+  --radius: 10px;
+  --radius-sm: 6px;
+}
+
+*{ box-sizing: border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(24,116,180,.10), transparent 60%),
+    var(--bg);
+  color: var(--text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+code, .mono{ font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; }
+.muted{ color: var(--muted); }
+.faint{ color: var(--faint); }
+
+.view{ min-height:100vh; display:flex; flex-direction:column; }
+.view[hidden]{ display:none; }
+
+/* ---------------- topbar (grid view) ---------------- */
+.topbar{
+  display:flex; align-items:center; justify-content:space-between;
+  padding: 18px 32px;
+  border-bottom: 1px solid var(--border-soft);
+  position: sticky; top:0; z-index:5;
+  backdrop-filter: blur(10px);
+  background: rgba(11,13,16,.85);
+}
+.brand{ display:flex; align-items:center; gap:12px; }
+.brand-mark{
+  width:34px; height:34px; border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+  font-family:'IBM Plex Mono'; font-weight:600; font-size:12px; letter-spacing:.03em;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color:#fff;
+  box-shadow: 0 4px 18px rgba(24,116,180,.35);
+}
+.brand-text{ display:flex; flex-direction:column; line-height:1.15; }
+.brand-title{ font-weight:600; font-size:15px; }
+.brand-sub{ font-size:11.5px; color: var(--muted); letter-spacing:.02em; }
+
+.topbar-status{ display:flex; align-items:center; gap:8px; font-size:12px; color:var(--muted); font-family:'IBM Plex Mono'; }
+.dot{ width:7px; height:7px; border-radius:50%; background: var(--ok); box-shadow: 0 0 0 3px rgba(74,222,128,.15); }
+.dot.stale{ background: var(--faint); box-shadow:none; }
+
+/* ---------------- grid view body ---------------- */
+.grid-wrap{ padding: 40px 32px 80px; max-width: 1400px; margin: 0 auto; width:100%; }
+.grid-heading h1{
+  font-family:'Fraunces'; font-weight:600; font-size:34px; margin:0 0 8px;
+  letter-spacing:-.01em;
+}
+.grid-heading p{ color:var(--muted); margin:0 0 32px; max-width:560px; font-size:14px; line-height:1.6; }
+.grid-heading code{ color:var(--text); background:var(--raised); padding:1px 6px; border-radius:4px; font-size:12.5px; }
+
+.frame-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(268px, 1fr));
+  gap:20px;
+}
+.frame-card{
+  background: var(--panel);
+  border:1px solid var(--border);
+  border-radius: var(--radius);
+  overflow:hidden;
+  cursor:pointer;
+  transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease;
+  display:flex; flex-direction:column;
+}
+.frame-card:hover{
+  transform: translateY(-3px);
+  border-color: var(--accent-border);
+  box-shadow: 0 14px 36px rgba(0,0,0,.4), 0 0 0 1px rgba(24,116,180,.15);
+}
+.frame-card-thumb{
+  aspect-ratio: 16/10;
+  background: var(--raised);
+  position:relative; overflow:hidden;
+  display:flex; align-items:center; justify-content:center;
+}
+.frame-card-thumb img{ width:100%; height:100%; object-fit:cover; object-position: top; display:block; }
+.frame-card-thumb .placeholder{
+  color: var(--faint); font-family:'IBM Plex Mono'; font-size:11px; text-align:center; padding:20px;
+}
+.frame-card-thumb .placeholder svg{ opacity:.5; margin-bottom:8px; }
+.frame-card-body{ padding:14px 16px 16px; display:flex; flex-direction:column; gap:4px; }
+.frame-card-title{ font-weight:600; font-size:14.5px; }
+.frame-card-meta{ font-size:11.5px; color:var(--muted); font-family:'IBM Plex Mono'; }
+
+/* ---------------- detail view ---------------- */
+.detail-topbar{
+  display:flex; align-items:center; gap:18px;
+  padding: 14px 24px; border-bottom:1px solid var(--border-soft);
+  background: rgba(11,13,16,.9); backdrop-filter: blur(10px);
+  position:sticky; top:0; z-index:6;
+}
+.back-btn{
+  display:flex; align-items:center; gap:6px;
+  background:var(--raised); border:1px solid var(--border); color:var(--text);
+  padding:7px 12px 7px 8px; border-radius:8px; font-size:13px; font-weight:500; cursor:pointer;
+  transition: background .15s, border-color .15s;
+}
+.back-btn:hover{ background:var(--raised-hover); border-color: var(--accent-border); }
+.detail-title{ font-weight:600; font-size:15px; flex:1; }
+.detail-figma-link a{ color:var(--accent-2); font-size:12.5px; text-decoration:none; font-family:'IBM Plex Mono'; }
+.detail-figma-link a:hover{ text-decoration:underline; }
+
+.detail-body{ flex:1; display:flex; min-height:0; }
+
+/* sidebar = "slides" panel */
+.sidebar{
+  width: 232px; flex-shrink:0;
+  border-right: 1px solid var(--border-soft);
+  overflow-y:auto;
+  padding: 14px 10px 40px;
+  background: linear-gradient(180deg, rgba(255,255,255,.012), transparent 200px);
+}
+.sidebar-group-label{
+  font-family:'IBM Plex Mono'; font-size:10.5px; text-transform:uppercase; letter-spacing:.08em;
+  color: var(--faint); padding: 14px 8px 6px;
+}
+.sidebar-group-label:first-child{ padding-top:4px; }
+.slide-item{
+  display:flex; gap:10px; align-items:center;
+  padding:7px 8px; border-radius:8px; cursor:pointer;
+  border:1px solid transparent;
+  margin-bottom:3px;
+  transition: background .12s, border-color .12s;
+}
+.slide-item:hover{ background: var(--raised); }
+.slide-item.active{ background: var(--accent-soft); border-color: var(--accent-border); }
+.slide-thumb{
+  width:52px; height:34px; border-radius:5px; background:var(--raised); flex-shrink:0;
+  overflow:hidden; border:1px solid var(--border);
+  display:flex; align-items:center; justify-content:center;
+}
+.slide-thumb img{ width:100%; height:100%; object-fit:cover; }
+.slide-thumb .ph{ font-size:8px; color:var(--faint); font-family:'IBM Plex Mono'; }
+.slide-label{ font-size:12.5px; line-height:1.3; }
+.slide-item.active .slide-label{ color:#fff; font-weight:500; }
+
+/* stage = main "slide" panel */
+.stage{ flex:1; display:flex; flex-direction:column; min-width:0; position:relative; }
+.stage-head{
+  padding: 20px 28px 0;
+  padding-right: 300px; /* reserve room so titles never sit under the preview card */
+  display:flex; align-items:flex-end; justify-content:space-between; gap:20px; flex-wrap:wrap;
+  min-height: 40px;
+}
+.stage-titles h2{ font-family:'Fraunces'; font-weight:600; font-size:22px; margin:0 0 2px; line-height:1.2; }
+.stage-titles .mono{ font-size:11.5px; }
+
+.tabs{ display:flex; align-items:flex-end; gap:4px; padding-bottom:4px; }
+
+/* floating preview card (before/after image, Figma screenshot, etc.) */
+.stage-preview{
+  position:absolute;
+  top:16px;
+  right:28px;
+  width:260px;
+  max-width:30%;
+  z-index:20; /* sits above stage-head + scroll content, below the sticky topbar (z-index:6 is lower stacking context so this is fine within .stage) */
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius: var(--radius);
+  overflow:hidden;
+  box-shadow: 0 18px 44px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.04);
+}
+.stage-preview[hidden]{ display:none; }
+.stage-preview img{ display:block; width:100%; height:auto; max-height:160px; object-fit:cover; }
+.stage-preview-expand{
+  position:absolute; top:8px; right:8px; z-index:1;
+  width:22px; height:22px; border-radius:6px; border:1px solid rgba(255,255,255,.12);
+  background:rgba(11,13,16,.65); backdrop-filter: blur(4px);
+  color:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center;
+  transition: background .12s;
+}
+.stage-preview-expand:hover{ background:rgba(11,13,16,.9); }
+
+@media (max-width: 980px){
+  .stage-head{ padding-right:28px; }
+  .stage-preview{ position:static; width:100%; max-width:none; margin:0 28px 14px; z-index:auto; }
+}
+
+/* centered "copy all" toolbar, separate from per-cell/per-group copy buttons */
+.stage-toolbar{
+  display:flex; justify-content:center;
+  padding: 12px 28px 0;
+}
+.copy-all-btn{
+  display:flex; align-items:center; gap:7px;
+  background:var(--raised); border:1px solid var(--border); color:var(--text);
+  padding:7px 16px; border-radius:20px; font-size:12.5px; font-weight:500; cursor:pointer;
+  transition: background .12s, border-color .12s, color .12s;
+}
+.copy-all-btn:hover{ background:var(--raised-hover); border-color:var(--accent-border); }
+.copy-all-btn.copied{ color:var(--ok); border-color: rgba(74,222,128,.4); }
+.copy-all-btn svg{ width:13px; height:13px; }
+.tab{
+  background:none; border:none; color:var(--muted); font-size:12.5px; font-weight:500;
+  padding:8px 12px; border-radius:7px 7px 0 0; cursor:pointer; position:relative;
+  border-bottom: 2px solid transparent;
+}
+.tab:hover{ color:var(--text); }
+.tab.active{ color:#fff; border-bottom-color: var(--accent-2); }
+
+.stage-scroll{ flex:1; overflow-y:auto; padding: 18px 28px 24px; }
+.panel[hidden]{ display:none; }
+
+/* ---------------- cell grid (content / style panels) ---------------- */
+.cell-group{ margin-bottom: 18px; border:1px solid var(--border); border-radius: var(--radius); overflow:hidden; background: var(--panel); }
+.cell-group-head{
+  display:flex; align-items:center; justify-content:space-between;
+  padding: 9px 12px; background: var(--raised);
+  font-family:'IBM Plex Mono'; font-size:11.5px; color:var(--muted); letter-spacing:.02em;
+  border-bottom:1px solid var(--border);
+}
+.cell-row{
+  display:flex; align-items:flex-start; gap:12px;
+  padding: 9px 12px; border-bottom:1px solid var(--border-soft);
+}
+.cell-row:last-child{ border-bottom:none; }
+.cell-row:hover{ background: rgba(255,255,255,.015); }
+.cell-key{
+  width: 190px; flex-shrink:0; font-family:'IBM Plex Mono'; font-size:12px; color:var(--muted);
+  padding-top:2px; word-break:break-word;
+}
+.cell-value{ flex:1; font-size:13px; line-height:1.55; word-break:break-word; white-space:pre-wrap; }
+.cell-value.mono{ font-size:12.5px; }
+.swatch{ display:inline-block; width:11px; height:11px; border-radius:3px; margin-right:6px; vertical-align:-1px; border:1px solid rgba(255,255,255,.25); }
+
+.copy-btn{
+  flex-shrink:0; width:26px; height:26px; border-radius:6px; border:1px solid var(--border);
+  background: var(--raised); color: var(--muted); cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+  transition: background .12s, color .12s, border-color .12s;
+}
+.copy-btn:hover{ background: var(--raised-hover); color:#fff; border-color: var(--accent-border); }
+.copy-btn.copied{ color: var(--ok); border-color: rgba(74,222,128,.4); }
+.copy-btn svg{ width:13px; height:13px; }
+
+.group-copy{ flex-shrink:0; }
+
+.empty-state{
+  color: var(--faint); font-size:13px; padding: 30px 8px; text-align:center; font-family:'IBM Plex Mono';
+}
+
+/* skeleton panel */
+.skeleton-block{
+  position:relative; background: var(--panel); border:1px solid var(--border); border-radius: var(--radius);
+  padding: 18px 18px 18px 20px;
+}
+.skeleton-block pre{
+  margin:0; font-family:'IBM Plex Mono'; font-size:12px; line-height:1.6; color:#C9D1D9;
+  white-space:pre; overflow-x:auto;
+}
+.skeleton-block .copy-btn{ position:absolute; top:12px; right:12px; }
+
+/* raw json panel */
+.raw-block{ position:relative; }
+.raw-block pre{
+  margin:0; background: var(--panel); border:1px solid var(--border); border-radius: var(--radius);
+  padding: 18px 20px; font-family:'IBM Plex Mono'; font-size:12px; line-height:1.6; color:#C9D1D9;
+  white-space:pre-wrap; word-break:break-word;
+}
+.raw-block .copy-btn{ position:absolute; top:12px; right:12px; }
+
+/* ---------------- assets strip ---------------- */
+.assets-strip{
+  border-top:1px solid var(--border-soft); background: rgba(255,255,255,.012);
+  padding: 12px 28px 16px;
+}
+.assets-strip-label{ font-family:'IBM Plex Mono'; font-size:10.5px; text-transform:uppercase; letter-spacing:.08em; color:var(--faint); margin-bottom:10px; }
+.assets-track{ display:flex; gap:12px; overflow-x:auto; padding-bottom:4px; }
+.asset-card{
+  flex-shrink:0; width:150px; border:1px solid var(--border); border-radius:9px; overflow:hidden; background:var(--panel);
+}
+.asset-thumb{ width:150px; height:96px; background:var(--raised); display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.asset-thumb img{ width:100%; height:100%; object-fit:cover; cursor: zoom-in; }
+.asset-meta{ padding:8px 9px; display:flex; align-items:center; justify-content:space-between; gap:6px; }
+.asset-name{ font-family:'IBM Plex Mono'; font-size:10.5px; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.asset-actions{ display:flex; gap:4px; }
+.asset-actions .copy-btn{ width:22px; height:22px; }
+.asset-actions .copy-btn svg{ width:11px; height:11px; }
+
+/* ---------------- toast ---------------- */
+.toast{
+  position:fixed; bottom:22px; left:50%; transform: translateX(-50%) translateY(20px);
+  background: #10131a; border:1px solid var(--border); color:#fff;
+  padding:9px 16px; border-radius:8px; font-size:12.5px; font-family:'IBM Plex Mono';
+  opacity:0; pointer-events:none; transition: opacity .18s ease, transform .18s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,.5);
+  display:flex; align-items:center; gap:8px; z-index:50;
+}
+.toast.show{ opacity:1; transform: translateX(-50%) translateY(0); }
+.toast .tick{ color: var(--ok); }
+
+/* scrollbars */
+::-webkit-scrollbar{ width:10px; height:10px; }
+::-webkit-scrollbar-track{ background:transparent; }
+::-webkit-scrollbar-thumb{ background: var(--border); border-radius:6px; }
+::-webkit-scrollbar-thumb:hover{ background:#2c3239; }
+
+@media (max-width: 780px){
+  .sidebar{ width: 180px; }
+  .cell-key{ width:120px; }
+}

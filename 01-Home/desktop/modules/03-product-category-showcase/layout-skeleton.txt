@@ -1,0 +1,87 @@
+PRODUCT CATEGORY SHOWCASE — Layout Skeleton (node 190:1496 | 1920 x 1472)
+================================================================================
+
++------------------------------------------------------------------------------+
+|                                                                                |
+|                        +----------------------------+                        |
+|                        |  () Product Ecosystem       |  <- badge, centered    |
+|                        +----------------------------+                        |
+|                                                                                |
+|                A COMPLETE PORTFOLIO OF SURFACES.                              |
+|                 ^ heading, 42px SemiBold, centered                            |
+|                                                                                |
+|      Three categories. Hundreds of finishes. One uncompromising standard      |
+|         of craftsmanship, from raw board to refined facade.                   |
+|                 ^ subcopy, centered, 741px max width                          |
+|                                                                                |
+|  +----------------+  +--------------------------------+  +----------------+  |
+|  |################|  |//////////////////////////(o)///|  |################|  |
+|  |################|  |///////////////////////////////|  |################|  |
+|  |####  CARD 1  ###|  |////////   CARD 2 (WIDE)  //////|  |####  CARD 3  ##|  |
+|  |####  (HPL)  ####|  |//// big overlay title:  ///////|  |#### (EDGE   ###|  |
+|  |################|  |////  "COMPACT LAMINATES" ///////|  |####  BANDS) ###|  |
+|  |################|  |///////////////////////////////|  |################|  |
+|  |HIGH-PRESSURE    |  |///////////////////////////////|  |EDGE BANDS      |  |
+|  |LAMINATES        |  |///////////////////////////////|  |                |  |
+|  |----             |  |///////////////////////////////|  |----            |  |
+|  +----------------+  +--------------------------------+  +----------------+  |
+|   506px wide            756px wide (featured, larger)      506px wide        |
+|                                                                                |
+|  |------------------------- 3-column row, gap between cards -----------------||
+|                                                                                |
+|                                                                                |
+|                              A I R O L A M                                    |
+|                    ^ giant faint watermark text (256px, #E9F3FA)              |
+|                      positioned behind/below the card row, decorative only    |
+|                                                                                |
++------------------------------------------------------------------------------+
+
+STRUCTURE MAP
+--------------
+Group 1171276721 (1920x1472)
+ |
+ |-- Frame 1321315630 (1920x1233)
+ |     |-- Frame 1321315634  (section header, centered)
+ |     |     |-- Frame 1321315633 (badge + heading, 14px gap)
+ |     |     |     |-- badge pill: "Product Ecosystem"
+ |     |     |     |-- heading: "A complete portfolio of surfaces."
+ |     |     |-- subcopy: "Three categories. Hundreds of finishes..."
+ |     |
+ |     |-- Frame 48095823  (3-card row, 1800px wide)
+ |           |-- Group 48095820 (Card 1: HPL, 506px)
+ |           |     |-- Rectangle 1487 (image, hasImageFill)
+ |           |     |-- Frame 1321315654 (label: "High-Pressure Laminates" + underline)
+ |           |
+ |           |-- Group 48095822 (Card 2: Compact Laminates, 756px, FEATURED)
+ |           |     |-- Rectangle 1485 (image, hasImageFill)
+ |           |     |-- Frame 1321315651 (hidden dup label, ignore)
+ |           |     |-- Frame 1321315652 (floating glass-icon badge, top-right)
+ |           |     |-- Frame 1321315654 (BIG overlay title: "Compact Laminates", 80px)
+ |           |
+ |           |-- Group 48095821 (Card 3: Edge Bands, 506px)
+ |                 |-- Rectangle 1486 (image, hasImageFill)
+ |                 |-- Frame 1321315654 (label: "Edge bands" + underline)
+ |
+ |-- "Airolam" TEXT (giant watermark, 256px, #E9F3FA, behind card row)
+
+ALIGNMENT NOTES
+---------------
+- Section header block is fully centered (badge, heading, subcopy all center-aligned)
+- 3-card row: NOT equal-width — center card (Compact Laminates) is visually
+  the "hero" of the trio at 756px vs. 506px for the two side cards
+- Center card's category label renders as a HUGE overlay title (80px) directly
+  on the image, while side cards use a small caption below the image (22px)
+  with a short cyan underline accent (#5CC5CF)
+- Center card also has a floating circular icon button (top-right corner,
+  glassmorphism style) — likely links to the full "Compact" category page
+- The giant "AIROLAM" watermark sits behind/below everything as a purely
+  decorative full-width brand texture — do not treat as readable content
+
+CONTENT FLAGS (for whoever builds this)
+----------------------------------------
+- Card 1 (HPL) and Card 3 (Edge Bands) both have a HIDDEN description line
+  using the exact same generic text ("Solid colors, woodgrains, textures...")
+  — this is draft/placeholder copy, not category-specific. Needs real copy
+  before going live, or should be left out if intentionally hidden.
+- Card 2 also has a hidden, mismatched leftover label reading
+  "High-Pressure Laminates" — dead content, safe to ignore/remove.

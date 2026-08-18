@@ -1,0 +1,62 @@
+{
+  "id": "I184:740;86:310",
+  "name": "Frame 1321315658",
+  "type": "FRAME",
+  "width": 552,
+  "height": 146,
+  "autoLayout": {
+    "direction": "column",
+    "gap": 25,
+    "padding": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "primaryAxisAlign": "MIN",
+    "counterAxisAlign": "MIN",
+    "sizingHorizontal": "FIXED",
+    "sizingVertical": "HUG"
+  },
+  "children": [
+    {
+      "id": "I184:740;86:311",
+      "name": "Frame 1321315620",
+      "type": "FRAME",
+      "width": 112,
+      "height": 37,
+      "autoLayout": {
+        "direction": "row",
+        "gap": 10,
+        "padding": {
+          "top": 10,
+          "right": 20,
+          "bottom": 10,
+          "left": 20
+        },
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "sizingHorizontal": "HUG",
+        "sizingVertical": "HUG"
+      },
+      "children": [
+        {
+          "id": "I184:740;86:312",
+          "name": "20 Decors",
+          "type": "TEXT",
+          "width": 72,
+          "height": 17,
+          "text": "20 Decors"
+        }
+      ]
+    },
+    {
+      "id": "I184:740;86:313",
+      "name": "Authentic wood-inspired surfaces that capture the warmth, texture, and natural character of timber with refined precision.",
+      "type": "TEXT",
+      "width": 552,
+      "height": 84,
+      "text": "Authentic wood-inspired surfaces that capture the warmth, texture, and natural character of timber with refined precision."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "moduleName": "Rectangle 1489",
+  "nodeId": "I184:740;86:304",
+  "figmaLink": "https://www.figma.com/design/FILE_KEY_UNKNOWN/?node-id=I184-740;86:304",
+  "dimensions": {
+    "width": 985,
+    "height": 522
+  },
+  "status": "draft-auto — role labels are heuristic guesses, verify before relying on them",
+  "background": {
+    "type": "IMAGE",
+    "assetFile": "assets/background.webp",
+    "verifiedClean": false,
+    "note": "Not yet checked against a separate asset-library frame — see figma-page-extraction skill step 3b before trusting this as the final source."
+  },
+  "textContent": []
+}

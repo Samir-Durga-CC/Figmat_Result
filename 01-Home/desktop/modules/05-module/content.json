@@ -1,0 +1,29 @@
+{
+  "moduleName": "Frame 1321315658",
+  "nodeId": "I184:740;86:310",
+  "figmaLink": "https://www.figma.com/design/FILE_KEY_UNKNOWN/?node-id=I184-740;86:310",
+  "dimensions": {
+    "width": 552,
+    "height": 146
+  },
+  "status": "draft-auto — role labels are heuristic guesses, verify before relying on them",
+  "background": {
+    "type": "none-detected"
+  },
+  "textContent": [
+    {
+      "role": "stat-value",
+      "text": "20 Decors",
+      "font": null,
+      "nodeId": "I184:740;86:312",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "body-copy",
+      "text": "Authentic wood-inspired surfaces that capture the warmth, texture, and natural character of timber with refined precision.",
+      "font": null,
+      "nodeId": "I184:740;86:313",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    }
+  ]
+}

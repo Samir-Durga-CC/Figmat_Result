@@ -1,0 +1,43 @@
+{
+  "id": "I184:740;166:687",
+  "name": "Group 1171276716",
+  "type": "GROUP",
+  "width": 846,
+  "height": 192,
+  "children": [
+    {
+      "id": "I184:740;166:688",
+      "name": "Frame 1321315748",
+      "type": "FRAME",
+      "width": 570,
+      "height": 192,
+      "children": [
+        {
+          "id": "I184:740;166:689",
+          "name": "Wood Collection",
+          "type": "TEXT",
+          "width": 669,
+          "height": 182,
+          "text": "Wood\nCollection"
+        }
+      ]
+    },
+    {
+      "id": "I184:740;166:690",
+      "name": "Frame 1321315749",
+      "type": "FRAME",
+      "width": 276,
+      "height": 192,
+      "children": [
+        {
+          "id": "I184:740;166:691",
+          "name": "Woodgrain Collection",
+          "type": "TEXT",
+          "width": 741,
+          "height": 182,
+          "text": "Woodgrain Collection"
+        }
+      ]
+    }
+  ]
+}

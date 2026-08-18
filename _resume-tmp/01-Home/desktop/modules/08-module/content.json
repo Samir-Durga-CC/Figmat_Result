@@ -1,0 +1,32 @@
+{
+  "moduleName": "Frame 1321315638",
+  "nodeId": "57:485",
+  "figmaLink": "https://www.figma.com/design/FILE_KEY_UNKNOWN/?node-id=57-485",
+  "dimensions": {
+    "width": 1920,
+    "height": 870
+  },
+  "status": "draft-auto — role labels are heuristic guesses, verify before relying on them",
+  "background": {
+    "type": "IMAGE",
+    "assetFile": "assets/background.webp",
+    "verifiedClean": false,
+    "note": "Not yet checked against a separate asset-library frame — see figma-page-extraction skill step 3b before trusting this as the final source."
+  },
+  "textContent": [
+    {
+      "role": "supporting-copy",
+      "text": "Unlock your dream Laminates today!",
+      "font": null,
+      "nodeId": "57:489",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "body-copy",
+      "text": "A closer look into the making of surfaces that combine advanced engineering, timeless aesthetics, and global manufacturing excellence.",
+      "font": null,
+      "nodeId": "57:491",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    }
+  ]
+}

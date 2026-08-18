@@ -1,0 +1,18 @@
+"Frame 1321315724" — 1920x477 (auto-generated from measured geometry)
+======================================================================
+- Frame 1321315724 (FRAME) 1920x477 @ (?,?)
+  - Frame 1321315726 (FRAME) 2168x446 @ (?,?) [column, gap:39, align:CENTER/CENTER]
+    - Frame 1321315721 (FRAME) 760x37 @ (?,?) [row, gap:12, align:CENTER/CENTER]
+      - We’re on Instagram now! (TEXT) 345x32 @ (?,?) "We’re on Instagram now!"
+      - Frame 1321315620 (FRAME) 130x37 @ (?,?) [row, gap:10, align:CENTER/CENTER]
+        - fOLLOW uS (TEXT) 90x17 @ (?,?) "fOLLOW uS"
+      - @airolamlaminates (TEXT) 261x32 @ (?,?) "@airolamlaminates"
+    - Frame 1321315725 (FRAME) 2168x370 @ (?,?) [row, gap:17, align:MIN/CENTER]
+      - Rectangle 1494 (RECTANGLE) 350x370 @ (?,?)
+      - Rectangle 1495 (RECTANGLE) 350x370 @ (?,?)
+      - Rectangle 1496 (RECTANGLE) 350x370 @ (?,?)
+      - Group 1171276712 (GROUP) 350x370 @ (?,?)
+        - Rectangle 1498 (RECTANGLE) 350x370 @ (?,?)
+        - instagram [Neaticons] (FRAME) 46x46 @ (?,?)
+      - Rectangle 1499 (RECTANGLE) 350x370 @ (?,?)
+      - Rectangle 1500 (RECTANGLE) 350x370 @ (?,?)

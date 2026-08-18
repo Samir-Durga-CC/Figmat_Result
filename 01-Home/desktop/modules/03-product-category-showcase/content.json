@@ -1,0 +1,86 @@
+{
+  "moduleName": "Product Category Showcase (\"A Complete Portfolio of Surfaces\")",
+  "nodeId": "190:1496",
+  "figmaLink": "https://www.figma.com/design/mCgliqKAfeWfnM91gCCvRs/Airolam--Copy-?node-id=190-1496",
+  "dimensions": { "width": 1920, "height": 1472 },
+  "componentType": "3-column product category card grid with a giant decorative watermark heading beneath it",
+  "background": {
+    "type": "SOLID (no photo background at group level)",
+    "note": "Each of the 3 cards carries its own individual photo as a fill — see 'cards' array. No shared banner/library reference found for these three (unlike the hero); Rectangle 1485/1486/1487 ARE the clean source images."
+  },
+  "sectionHeader": {
+    "badge": {
+      "text": "Product Ecosystem",
+      "font": { "family": "Montserrat", "style": "SemiBold", "size": 14, "textCase": "TITLE" },
+      "color": "#0081C5",
+      "container": { "cornerRadius": 110, "stroke": "1px #0081C5", "backgroundBlur": 4 }
+    },
+    "heading": {
+      "text": "A complete portfolio of surfaces.",
+      "font": { "family": "Montserrat", "style": "SemiBold", "size": 42, "lineHeight": "123%", "textCase": "TITLE" },
+      "color": "#101010",
+      "align": "center"
+    },
+    "subcopy": {
+      "text": "Three categories. Hundreds of finishes. One uncompromising standard of craftsmanship, from raw board to refined facade.",
+      "font": { "family": "Montserrat", "style": "Medium", "size": 16, "lineHeight": "150%", "textCase": "TITLE" },
+      "color": "#4E5462",
+      "align": "center"
+    }
+  },
+  "cards": [
+    {
+      "position": 1,
+      "layout": "narrow (506px wide, standard card)",
+      "categoryLabel": "High-Pressure Laminates",
+      "labelFont": { "family": "Montserrat", "style": "SemiBold", "size": 22, "textCase": "UPPER", "letterSpacing": "1%" },
+      "labelColor": "#FFFFFF",
+      "underline": "3px solid #5CC5CF, 73px wide",
+      "description": {
+        "text": "Solid colors, woodgrains, textures and finishes for furniture, walls and considered cabinetry.",
+        "visible": false,
+        "note": "This description text exists in Figma but is set to hidden/invisible — likely draft copy not yet finalized for display. Flagging rather than using it, since it may not be the intended final copy for HPL specifically (reads generic)."
+      },
+      "image": { "nodeId": "79:632", "figmaName": "Rectangle 1487", "assetFile": "assets/card-1-hpl.webp" }
+    },
+    {
+      "position": 2,
+      "layout": "wide/featured (756px wide, center card, large overlay title)",
+      "categoryLabel": "Compact Laminates",
+      "labelFont": { "family": "Montserrat", "style": "SemiBold", "size": 80, "textCase": "UPPER", "letterSpacing": "1%" },
+      "labelColor": "#FFFFFF",
+      "labelNote": "Rendered as a large overlaid title directly on the image (not a small caption like the side cards) — this is the visual focal point of the 3-card row.",
+      "hiddenDuplicateLabel": {
+        "text": "High-Pressure Laminates",
+        "visible": false,
+        "note": "A second, smaller 'High-Pressure Laminates' text node also exists inside this card but is hidden — appears to be leftover/mismatched draft content, ignore it."
+      },
+      "floatingBadgeIcon": {
+        "description": "Circular glass-morphism icon button (100px, translucent white 15% fill, white stroke, blur) with an up-right diagonal arrow, positioned top-right of the card — likely a 'view more / expand' affordance",
+        "nodeId": "79:644"
+      },
+      "image": { "nodeId": "79:639", "figmaName": "Rectangle 1485", "assetFile": "assets/card-2-compact-laminates.webp" }
+    },
+    {
+      "position": 3,
+      "layout": "narrow (506px wide, standard card)",
+      "categoryLabel": "Edge bands",
+      "labelFont": { "family": "Montserrat", "style": "SemiBold", "size": 22, "textCase": "UPPER", "letterSpacing": "1%" },
+      "labelColor": "#FFFFFF",
+      "underline": "3px solid #5CC5CF, 73px wide",
+      "description": {
+        "text": "Solid colors, woodgrains, textures and finishes for furniture, walls and considered cabinetry.",
+        "visible": false,
+        "note": "Same hidden generic description text reused from card 1 — draft placeholder, not category-specific. Same flag applies."
+      },
+      "image": { "nodeId": "79:626", "figmaName": "Rectangle 1486", "assetFile": "assets/card-3-edge-bands.webp" }
+    }
+  ],
+  "decorativeWatermark": {
+    "text": "Airolam",
+    "font": { "family": "Montserrat", "style": "ExtraBold", "size": 256, "textCase": "UPPER", "letterSpacing": "14%" },
+    "color": "#E9F3FA",
+    "note": "Giant, very-light-blue background watermark text sitting behind/below the card row — purely decorative brand texture, not meant to be read as content.",
+    "nodeId": "79:730"
+  }
+}

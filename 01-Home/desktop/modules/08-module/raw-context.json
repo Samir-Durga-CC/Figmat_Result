@@ -1,0 +1,236 @@
+{
+  "id": "57:485",
+  "name": "Frame 1321315638",
+  "type": "FRAME",
+  "x": 0,
+  "y": 6100,
+  "width": 1920,
+  "height": 870,
+  "absoluteX": -1933,
+  "absoluteY": 6100,
+  "layoutMode": "NONE",
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "MIN",
+  "layoutPositioning": "AUTO",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "FIXED",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "fill": "fill_mjlwdi",
+  "children": [
+    {
+      "id": "60:549",
+      "name": "Frame 1321315650",
+      "type": "FRAME",
+      "x": 230,
+      "y": 640,
+      "width": 1460,
+      "height": 164,
+      "absoluteX": -1703,
+      "absoluteY": 6740,
+      "layoutMode": "HORIZONTAL",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER",
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "itemSpacing": 208,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "children": [
+        {
+          "id": "57:489",
+          "name": "Unlock your dream Laminates today!",
+          "type": "TEXT",
+          "x": 0,
+          "y": 0,
+          "width": 865,
+          "height": 164,
+          "absoluteX": -1703,
+          "absoluteY": 6740,
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "fill": "fill_nll9eq",
+          "characters": "Unlock your dream Laminates today!",
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "textStyle": "text_1lqxmtr"
+        },
+        {
+          "id": "57:491",
+          "name": "A closer look into the making of surfaces that combine advanced engineering, timeless aesthetics, and global manufacturing excellence.",
+          "type": "TEXT",
+          "x": 1073,
+          "y": 52,
+          "width": 387,
+          "height": 60,
+          "absoluteX": -630,
+          "absoluteY": 6792,
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "fill": "fill_nll9eq",
+          "characters": "A closer look into the making of surfaces that combine advanced engineering, timeless aesthetics, and global manufacturing excellence.",
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "textStyle": "text_qmwgj3"
+        }
+      ]
+    },
+    {
+      "id": "57:497",
+      "name": "Group 48095812",
+      "type": "GROUP",
+      "x": 875,
+      "y": 276,
+      "width": 170,
+      "height": 170,
+      "absoluteX": -1058,
+      "absoluteY": 6376,
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "children": [
+        {
+          "id": "57:493",
+          "name": "Ellipse 1",
+          "type": "ELLIPSE",
+          "x": 888,
+          "y": 289,
+          "width": 145,
+          "height": 145,
+          "absoluteX": -1045,
+          "absoluteY": 6389,
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "fill": "fill_145lr4p",
+          "effect": "effect_1pf5v6x"
+        },
+        {
+          "id": "57:494",
+          "name": "Ellipse 2",
+          "type": "ELLIPSE",
+          "x": 875,
+          "y": 276,
+          "width": 170,
+          "height": 170,
+          "absoluteX": -1058,
+          "absoluteY": 6376,
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "opacity": 0.800000011920929,
+          "stroke": "fill_nll9eq",
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE"
+        },
+        {
+          "id": "57:496",
+          "name": "Polygon 1",
+          "type": "POLYGON",
+          "x": 980,
+          "y": 342,
+          "width": 40,
+          "height": 40,
+          "absoluteX": -993.0000017484556,
+          "absoluteY": 6441.999998251545,
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "rotation": -90.00000250447806,
+          "cornerRadius": 3,
+          "fill": "fill_nll9eq",
+          "svg": "<svg width=\"27\" height=\"31\" viewBox=\"0 0 27 31\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M25.5 12.5308C27.5 13.6855 27.5 16.5723 25.5 17.727L4.5 29.8513C2.5 31.006 -1.50515e-06 29.5627 -1.4042e-06 27.2533L-3.44255e-07 3.00455C-2.43308e-07 0.695149 2.5 -0.748228 4.5 0.406473L25.5 12.5308Z\" fill=\"white\"/>\n</svg>\n"
+        }
+      ]
+    }
+  ],
+  "globalVars": {
+    "styles": {
+      "fill_mjlwdi": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "d7a53a3474316bf7a14d92cac4e84f8c05aaf98f"
+        },
+        {
+          "type": "GRADIENT_LINEAR",
+          "gradientStops": [
+            {
+              "position": 0,
+              "color": "#000000"
+            },
+            {
+              "position": 1,
+              "color": "#00000033"
+            }
+          ],
+          "gradientTransform": [
+            [
+              -1.1886797690019413e-15,
+              -1,
+              1
+            ],
+            [
+              1.0000001192092896,
+              -7.195771468238672e-16,
+              0
+            ]
+          ]
+        }
+      ],
+      "fill_nll9eq": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF"
+        }
+      ],
+      "text_1lqxmtr": {
+        "fontFamily": "Montserrat",
+        "fontStyle": "SemiBold",
+        "fontSize": 68,
+        "lineHeight": {
+          "unit": "PERCENT",
+          "value": 120.00000476837158
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textCase": "UPPER"
+      },
+      "text_qmwgj3": {
+        "fontFamily": "Montserrat",
+        "fontStyle": "Medium",
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "PERCENT",
+          "value": 139.9999976158142
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        }
+      },
+      "fill_145lr4p": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF52"
+        }
+      ],
+      "effect_1pf5v6x": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 20
+        }
+      ]
+    }
+  }
+}

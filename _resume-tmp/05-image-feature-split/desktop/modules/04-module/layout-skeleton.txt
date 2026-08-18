@@ -1,0 +1,8 @@
+"Group 1171276716" — 846x192 (auto-generated from measured geometry)
+======================================================================
+- Group 1171276716 (GROUP) 846x192 @ (?,?)
+  - Frame 1321315748 (FRAME) 570x192 @ (?,?)
+    - Wood Collection (TEXT) 669x182 @ (?,?) "Wood
+Collection"
+  - Frame 1321315749 (FRAME) 276x192 @ (?,?)
+    - Woodgrain Collection (TEXT) 741x182 @ (?,?) "Woodgrain Collection"

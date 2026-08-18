@@ -1,0 +1,179 @@
+{
+  "id": "184:740",
+  "name": "Frame 1321315774",
+  "type": "INSTANCE",
+  "width": 1920,
+  "height": 804,
+  "children": [
+    {
+      "id": "I184:740;86:304",
+      "name": "Rectangle 1489",
+      "type": "RECTANGLE",
+      "width": 985,
+      "height": 522
+    },
+    {
+      "id": "I184:740;182:729",
+      "name": "image 93",
+      "type": "RECTANGLE",
+      "width": 1531,
+      "height": 723
+    },
+    {
+      "id": "I184:740;86:305",
+      "name": "Frame 1321315657",
+      "type": "FRAME",
+      "width": 174,
+      "height": 522,
+      "autoLayout": {
+        "direction": "column",
+        "gap": 30,
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "sizingHorizontal": "FIXED",
+        "sizingVertical": "HUG"
+      },
+      "children": [
+        {
+          "id": "I184:740;86:306",
+          "name": "Rectangle 1492",
+          "type": "RECTANGLE",
+          "width": 174,
+          "height": 108
+        },
+        {
+          "id": "I184:740;86:307",
+          "name": "Rectangle 1490",
+          "type": "RECTANGLE",
+          "width": 174,
+          "height": 108
+        },
+        {
+          "id": "I184:740;86:308",
+          "name": "Rectangle 1491",
+          "type": "RECTANGLE",
+          "width": 174,
+          "height": 108
+        },
+        {
+          "id": "I184:740;86:309",
+          "name": "Rectangle 1493",
+          "type": "RECTANGLE",
+          "width": 174,
+          "height": 108
+        }
+      ]
+    },
+    {
+      "id": "I184:740;86:310",
+      "name": "Frame 1321315658",
+      "type": "FRAME",
+      "width": 552,
+      "height": 146,
+      "autoLayout": {
+        "direction": "column",
+        "gap": 25,
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "sizingHorizontal": "FIXED",
+        "sizingVertical": "HUG"
+      },
+      "children": [
+        {
+          "id": "I184:740;86:311",
+          "name": "Frame 1321315620",
+          "type": "FRAME",
+          "width": 112,
+          "height": 37,
+          "autoLayout": {
+            "direction": "row",
+            "gap": 10,
+            "padding": {
+              "top": 10,
+              "right": 20,
+              "bottom": 10,
+              "left": 20
+            },
+            "primaryAxisAlign": "CENTER",
+            "counterAxisAlign": "CENTER",
+            "sizingHorizontal": "HUG",
+            "sizingVertical": "HUG"
+          },
+          "children": [
+            {
+              "id": "I184:740;86:312",
+              "name": "20 Decors",
+              "type": "TEXT",
+              "width": 72,
+              "height": 17,
+              "text": "20 Decors"
+            }
+          ]
+        },
+        {
+          "id": "I184:740;86:313",
+          "name": "Authentic wood-inspired surfaces that capture the warmth, texture, and natural character of timber with refined precision.",
+          "type": "TEXT",
+          "width": 552,
+          "height": 84,
+          "text": "Authentic wood-inspired surfaces that capture the warmth, texture, and natural character of timber with refined precision."
+        }
+      ]
+    },
+    {
+      "id": "I184:740;166:687",
+      "name": "Group 1171276716",
+      "type": "GROUP",
+      "width": 846,
+      "height": 192,
+      "children": [
+        {
+          "id": "I184:740;166:688",
+          "name": "Frame 1321315748",
+          "type": "FRAME",
+          "width": 570,
+          "height": 192,
+          "children": [
+            {
+              "id": "I184:740;166:689",
+              "name": "Wood Collection",
+              "type": "TEXT",
+              "width": 669,
+              "height": 182,
+              "text": "Wood\nCollection"
+            }
+          ]
+        },
+        {
+          "id": "I184:740;166:690",
+          "name": "Frame 1321315749",
+          "type": "FRAME",
+          "width": 276,
+          "height": 192,
+          "children": [
+            {
+              "id": "I184:740;166:691",
+              "name": "Woodgrain Collection",
+              "type": "TEXT",
+              "width": 741,
+              "height": 182,
+              "text": "Woodgrain Collection"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

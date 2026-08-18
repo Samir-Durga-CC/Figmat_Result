@@ -1,0 +1,17 @@
+{
+  "moduleName": "image 93",
+  "nodeId": "I184:740;182:729",
+  "figmaLink": "https://www.figma.com/design/FILE_KEY_UNKNOWN/?node-id=I184-740;182:729",
+  "dimensions": {
+    "width": 1531,
+    "height": 723
+  },
+  "status": "draft-auto — role labels are heuristic guesses, verify before relying on them",
+  "background": {
+    "type": "IMAGE",
+    "assetFile": "assets/background.webp",
+    "verifiedClean": false,
+    "note": "Not yet checked against a separate asset-library frame — see figma-page-extraction skill step 3b before trusting this as the final source."
+  },
+  "textContent": []
+}

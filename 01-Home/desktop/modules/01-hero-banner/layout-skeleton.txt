@@ -1,0 +1,56 @@
+HERO BANNER — Layout Skeleton (node 16:1242 | 1920 x 930)
+================================================================================
+
++------------------------------------------------------------------------------+
+|                                                                                |
+|                     [ full-bleed background image: banner 1 ]                |
+|                     [ + dark gradient overlay (0% -> 80%->100% black, top-down)]|
+|                                                                                |
+|                                                                                |
+|                        +----------------------------------+                  |
+|                        |  ()  Surfaces for Modern          |  <- pill badge   |
+|                        |      Architecture                 |     (blurred bg,|
+|                        +----------------------------------+      white 15%)  |
+|                                                                                |
+|         =====================================================                |
+|         ||  TRANSFORMING SPACES THROUGH INNOVATIVE SURFACES ||  <- headline  |
+|         =====================================================     76px, UPPER|
+|                                                                     centered  |
+|                              --------                                        |
+|                              (divider)                                        |
+|                                                                                |
+|  |---------------------------------|              |-------------------------||
+|  | A curated library of HPL and    |              | [Download Catalogue]    ||
+|  | compact laminates engineered    |              |         (btn)           ||
+|  | for architects, designers, and  |              |                          ||
+|  | distributors who define modern  |              | [ Explore Products ]    ||
+|  | European spaces.                |              |         (btn)           ||
+|  |---------------------------------|              |-------------------------||
+|   ^ body copy (left, 416px)                         ^ CTA pair (right, hug)  |
+|                                                                                |
++------------------------------------------------------------------------------+
+  ^ bottom row: space-between, 60px side margins, 789px from top
+
+STRUCTURE MAP
+--------------
+Frame 1321315618 (1920x930, image fill + gradient)
+ |
+ |-- Frame 1321315620  (centered content column, y=250)
+ |     |-- badge pill: "Surfaces for Modern Architecture"
+ |     |-- Group 48095797
+ |           |-- headline: "TRANSFORMING SPACES THROUGH..." (76px UPPER)
+ |           |-- Group 48095810 (divider / secondary element)
+ |
+ |-- Frame 1321315621  (bottom bar, y=789, space-between)
+       |-- Group 48095802
+       |     |-- body paragraph (416px wide)
+       |     |-- divider line (Vector 6)
+       |-- Frame 48095803
+             |-- btn: "Download Catalogue"
+             |-- btn: "Explore Products"
+
+ALIGNMENT NOTES
+---------------
+- Content is horizontally centered as a column in upper 2/3 of frame
+- Bottom row breaks into 2 columns: body text (left) <---SPACE_BETWEEN---> CTA buttons (right)
+- All text white (#FFFFFF), buttons are translucent glass-style (4% white fill + white stroke + blur)

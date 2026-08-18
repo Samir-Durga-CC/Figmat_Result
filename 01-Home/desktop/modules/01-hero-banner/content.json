@@ -1,0 +1,55 @@
+{
+  "moduleName": "Hero Banner",
+  "nodeId": "16:1242",
+  "figmaLink": "https://www.figma.com/design/mCgliqKAfeWfnM91gCCvRs/Airolam--Copy-?node-id=16-1242",
+  "dimensions": { "width": 1920, "height": 930 },
+  "background": {
+    "type": "IMAGE + GRADIENT_LINEAR overlay",
+    "imageHash": "b44f91df4ac7942e9e034bc6d1a92630af3cbc39",
+    "sourceNode": {
+      "id": "700:375",
+      "name": "banner 1",
+      "parentAssetFrame": "banners (3111:5973)",
+      "note": "Master banner image lives in a separate 'banners' asset frame (4 slides: 700:375 / 3111:5970 / 3111:5971 / 3111:5972), referenced as the fill on the hero frame (16:1242) rather than drawn inline. This is the clean, UI-free source image.",
+      "figmaLink": "https://www.figma.com/design/mCgliqKAfeWfnM91gCCvRs/Airolam--Copy-?node-id=700-375"
+    },
+    "gradientOverlay": "linear-gradient(top, rgba(0,0,0,0.8) 0%, #000000 100%)",
+    "assetFile": "assets/background.webp"
+  },
+  "textContent": [
+    {
+      "role": "eyebrow-badge",
+      "text": "Surfaces for Modern Architecture",
+      "font": { "family": "Montserrat", "style": "Medium", "size": 16, "lineHeight": "113%" },
+      "color": "#FFFFFF",
+      "container": { "cornerRadius": 110, "fill": "#00000026 (15% black)", "stroke": "1px #FFFFFF", "backgroundBlur": 4 }
+    },
+    {
+      "role": "headline",
+      "text": "Transforming spaces through [continues in nested group - likely 'innovative surfaces' or similar]",
+      "font": { "family": "Montserrat", "style": "Medium", "size": 76, "lineHeight": "123%", "textCase": "UPPER" },
+      "color": "#FFFFFF"
+    },
+    {
+      "role": "body-copy",
+      "text": "A curated library of HPL and compact laminates engineered for the architects, designers, and distributors who define modern European spaces.",
+      "font": { "family": "Montserrat", "style": "Medium", "size": 14, "lineHeight": "150%" },
+      "color": "#FFFFFF"
+    },
+    {
+      "role": "cta-button-primary",
+      "text": "Download Catalogue",
+      "font": { "family": "Montserrat", "style": "SemiBold", "size": 14, "textCase": "TITLE" },
+      "color": "#FFFFFF",
+      "button": { "cornerRadius": 2, "fill": "#FFFFFF0A (4% white)", "stroke": "1px #FFFFFF", "backgroundBlur": 10 }
+    },
+    {
+      "role": "cta-button-secondary",
+      "text": "Explore Products",
+      "font": { "family": "Montserrat", "style": "SemiBold", "size": 14, "textCase": "TITLE" },
+      "color": "#FFFFFF",
+      "button": { "cornerRadius": 2, "fill": "#FFFFFF0A (4% white)", "stroke": "1px #FFFFFF", "backgroundBlur": 10 }
+    }
+  ],
+  "layout": "Full-bleed hero image with dark gradient overlay; centered content column (badge -> headline -> divider); bottom row split: body copy (left) + CTA button pair (right)"
+}

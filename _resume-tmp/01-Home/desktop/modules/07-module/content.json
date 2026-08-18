@@ -1,0 +1,29 @@
+{
+  "moduleName": "Connectivity Options",
+  "nodeId": "121:942",
+  "figmaLink": "https://www.figma.com/design/FILE_KEY_UNKNOWN/?node-id=121-942",
+  "dimensions": {
+    "width": 1920,
+    "height": 1012
+  },
+  "status": "draft-auto — role labels are heuristic guesses, verify before relying on them",
+  "background": {
+    "type": "none-detected"
+  },
+  "textContent": [
+    {
+      "role": "label",
+      "text": "Where Airolam lives.",
+      "font": null,
+      "nodeId": "121:948",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "body-copy",
+      "text": "From the hush of a private kitchen to the wear of a hospital corridor Airolam surfaces hold the room together.",
+      "font": null,
+      "nodeId": "121:949",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    }
+  ]
+}

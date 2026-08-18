@@ -1,0 +1,64 @@
+BEFORE / AFTER SHOWCASE — Layout Skeleton (node 75:141 | 1460 x 840, centered in 1920 page)
+================================================================================
+
++------------------------------------------------------------------------------+
+|  +----------------------------+          +--------------------------------+  |
+|  | () The Airolam Difference  |          | See how Airolam elevates      |  |
+|  +----------------------------+          | ordinary spaces into bold     |  |
+|                                            | architectural statements      |  |
+|  FROM SURFACE TO STATEMENT                | through design and            |  |
+|   ^ heading, 42px SemiBold                | engineering.                  |  |
+|                                            +--------------------------------+  |
+|   ^ left block                             ^ right block (411px, supporting) |
+|  |-------------------------- SPACE BETWEEN ------------------------------|   |
+|                                                                                |
+|                                                                                |
+|  +----------------------------------------------------------------------+    |
+|  |################################|////////////////////////////////////|    |
+|  |################################|////////////////////////////////////|    |
+|  |######### BEFORE IMAGE ##########|<---- AFTER IMAGE ------->|         |    |
+|  |###### (full width base) ########|///// (right-half overlay)/////////|    |
+|  |################################|////////////////////////////////////|    |
+|  |################################|<========( o )=====>/////////////////|    |
+|  |################################|      ^ drag handle (100px circle,   |    |
+|  |################################|        <-> chevron icon, centered   |    |
+|  |################################|        on vertical divider line)    |    |
+|  |################################|////////////////////////////////////|    |
+|  |  (Before)                                              (After)  |    |    |
+|  |   ^ pill label,                                     ^ pill label,    |    |
+|  |     bottom-left corner                              bottom-right corner|  |
+|  +----------------------------------------------------------------------+    |
+|   ^ full image block, 1460 x 852, slight vertical bleed above heading row     |
+|                                                                                |
++------------------------------------------------------------------------------+
+
+STRUCTURE MAP
+--------------
+Group 48095816 (1460x840)
+ |
+ |-- Frame 1321315634  (heading row, SPACE_BETWEEN, y=3293)
+ |     |-- Frame 1321315633
+ |     |     |-- badge pill: "The Airolam Difference"
+ |     |     |-- heading: "From Surface to Statement"
+ |     |-- supporting copy text (411px, right-aligned block)
+ |
+ |-- Frame 1321315639  (image block, y=3439, 694px visible height)
+ |     |-- before-image (86:154) — full-width base layer, 1460x852
+ |     |-- after-image  (86:155) — right-half overlay, 730x852
+ |     |-- Group 48095823 (slider control)
+ |     |     |-- vertical divider line (8px white stroke + shadow)
+ |     |     |-- circular drag handle (100px, white, shadow)
+ |     |     |-- chevron icon (rotated -90deg, left/right arrows)
+ |     |-- "Before" pill label (bottom-left)
+ |     |-- "After" pill label (bottom-right)
+
+ALIGNMENT NOTES
+---------------
+- Heading row: 2-column space-between (badge+title stacked left / copy block right)
+- Image block bleeds slightly ABOVE the heading row's top edge (y=3281 vs 3293)
+  — i.e. images are absolutely/negatively positioned, not simple document flow
+- Slider divider sits at horizontal midpoint of the image (x=730 of 1460)
+- "Before"/"After" labels are floating pills anchored to bottom corners,
+  inset ~18px from each edge, ~31px tall, frosted-glass style (blur + shadow)
+- This is a draggable interactive component — in code this needs a JS-driven
+  clip-path or width-based reveal on the after-image layer, not just static CSS

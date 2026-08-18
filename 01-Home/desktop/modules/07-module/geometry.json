@@ -1,0 +1,224 @@
+{
+  "id": "121:942",
+  "name": "Connectivity Options",
+  "type": "FRAME",
+  "width": 1920,
+  "height": 1012,
+  "autoLayout": {
+    "direction": "column",
+    "gap": 10,
+    "padding": {
+      "top": 100,
+      "right": 229,
+      "bottom": 100,
+      "left": 229
+    },
+    "primaryAxisAlign": "MIN",
+    "counterAxisAlign": "MIN",
+    "sizingHorizontal": "FIXED",
+    "sizingVertical": "HUG"
+  },
+  "children": [
+    {
+      "id": "121:943",
+      "name": "Frame 1321315717",
+      "type": "FRAME",
+      "width": 1461,
+      "height": 812,
+      "autoLayout": {
+        "direction": "column",
+        "gap": 60,
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "sizingHorizontal": "HUG",
+        "sizingVertical": "HUG"
+      },
+      "children": [
+        {
+          "id": "121:944",
+          "name": "Frame 1321315634",
+          "type": "FRAME",
+          "width": 743,
+          "height": 173,
+          "autoLayout": {
+            "direction": "column",
+            "gap": 20,
+            "padding": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "primaryAxisAlign": "MIN",
+            "counterAxisAlign": "CENTER",
+            "sizingHorizontal": "HUG",
+            "sizingVertical": "HUG"
+          },
+          "children": [
+            {
+              "id": "121:945",
+              "name": "Frame 1321315633",
+              "type": "FRAME",
+              "width": 722,
+              "height": 103,
+              "autoLayout": {
+                "direction": "column",
+                "gap": 14,
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "primaryAxisAlign": "MIN",
+                "counterAxisAlign": "CENTER",
+                "sizingHorizontal": "FIXED",
+                "sizingVertical": "HUG"
+              },
+              "children": [
+                {
+                  "id": "121:946",
+                  "name": "Frame 1321315620",
+                  "type": "FRAME",
+                  "width": 141,
+                  "height": 37,
+                  "autoLayout": {
+                    "direction": "row",
+                    "gap": 10,
+                    "padding": {
+                      "top": 10,
+                      "right": 25,
+                      "bottom": 10,
+                      "left": 25
+                    },
+                    "primaryAxisAlign": "CENTER",
+                    "counterAxisAlign": "CENTER",
+                    "sizingHorizontal": "HUG",
+                    "sizingVertical": "HUG"
+                  }
+                },
+                {
+                  "id": "121:948",
+                  "name": "Where Airolam lives.",
+                  "type": "TEXT",
+                  "width": 722,
+                  "height": 52,
+                  "text": "Where Airolam lives."
+                }
+              ]
+            },
+            {
+              "id": "121:949",
+              "name": "From the hush of a private kitchen to the wear of a hospital corridor Airolam surfaces hold the room together.",
+              "type": "TEXT",
+              "width": 743,
+              "height": 50,
+              "text": "From the hush of a private kitchen to the wear of a hospital corridor Airolam surfaces hold the room together."
+            }
+          ]
+        },
+        {
+          "id": "121:950",
+          "name": "Frame 1321315718",
+          "type": "FRAME",
+          "width": 1461,
+          "height": 579,
+          "autoLayout": {
+            "direction": "row",
+            "gap": 25,
+            "padding": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "primaryAxisAlign": "MIN",
+            "counterAxisAlign": "MIN",
+            "sizingHorizontal": "FIXED",
+            "sizingVertical": "HUG"
+          },
+          "children": [
+            {
+              "id": "121:951",
+              "name": "Group 1171276713",
+              "type": "GROUP",
+              "width": 3931,
+              "height": 579,
+              "children": [
+                {
+                  "id": "121:952",
+                  "name": "01",
+                  "type": "INSTANCE",
+                  "width": 419,
+                  "height": 529
+                },
+                {
+                  "id": "121:953",
+                  "name": "02",
+                  "type": "INSTANCE",
+                  "width": 419,
+                  "height": 529
+                },
+                {
+                  "id": "121:954",
+                  "name": "03",
+                  "type": "INSTANCE",
+                  "width": 419,
+                  "height": 529
+                },
+                {
+                  "id": "121:955",
+                  "name": "04",
+                  "type": "INSTANCE",
+                  "width": 419,
+                  "height": 529
+                },
+                {
+                  "id": "121:956",
+                  "name": "05",
+                  "type": "INSTANCE",
+                  "width": 419,
+                  "height": 529
+                },
+                {
+                  "id": "121:957",
+                  "name": "06",
+                  "type": "INSTANCE",
+                  "width": 419,
+                  "height": 529
+                },
+                {
+                  "id": "121:958",
+                  "name": "07",
+                  "type": "INSTANCE",
+                  "width": 419,
+                  "height": 529
+                },
+                {
+                  "id": "121:959",
+                  "name": "08",
+                  "type": "INSTANCE",
+                  "width": 419,
+                  "height": 529
+                },
+                {
+                  "id": "121:960",
+                  "name": "09",
+                  "type": "INSTANCE",
+                  "width": 419,
+                  "height": 529
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

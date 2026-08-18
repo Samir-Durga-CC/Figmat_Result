@@ -1,0 +1,304 @@
+{
+  "id": "190:1529",
+  "name": "Frame 1321315754",
+  "type": "FRAME",
+  "x": 230,
+  "y": 7432,
+  "width": 1460,
+  "height": 277,
+  "absoluteX": -1703,
+  "absoluteY": 7432,
+  "layoutMode": "NONE",
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "MIN",
+  "layoutPositioning": "AUTO",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "FIXED",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 30,
+  "cornerRadii": {
+    "topLeft": 30,
+    "topRight": 30,
+    "bottomRight": 30,
+    "bottomLeft": 30
+  },
+  "fill": "fill_826uwj",
+  "children": [
+    {
+      "id": "332:1016",
+      "name": "Frame 1321315760",
+      "type": "FRAME",
+      "x": 364,
+      "y": 59.5,
+      "width": 1021,
+      "height": 155,
+      "absoluteX": -1339,
+      "absoluteY": 7491.5,
+      "layoutMode": "HORIZONTAL",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "itemSpacing": 129,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "children": [
+        {
+          "id": "190:1546",
+          "name": "Frame 1321315755",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 628,
+          "height": 155,
+          "absoluteX": -1339,
+          "absoluteY": 7491.5,
+          "layoutMode": "VERTICAL",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 24,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "children": [
+            {
+              "id": "190:1540",
+              "name": "Resources",
+              "type": "TEXT",
+              "x": 0,
+              "y": 0,
+              "width": 628,
+              "height": 47,
+              "absoluteX": -1339,
+              "absoluteY": 7491.5,
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FILL",
+              "layoutSizingVertical": "HUG",
+              "fill": "fill_nll9eq",
+              "characters": "Resources",
+              "textAlignHorizontal": "LEFT",
+              "textAlignVertical": "TOP",
+              "textStyle": "text_19hl30d"
+            },
+            {
+              "id": "190:1545",
+              "name": "Vector 64",
+              "type": "VECTOR",
+              "x": 0,
+              "y": 71,
+              "width": 137,
+              "height": 0,
+              "absoluteX": -1339,
+              "absoluteY": 7562.5,
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "stroke": "stroke_11wvfxw",
+              "strokeWeight": 3,
+              "strokeAlign": "CENTER",
+              "svg": "<svg width=\"140\" height=\"3\" viewBox=\"0 0 140 3\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M1.5 1.5H138.5\" stroke=\"#52E6F4\" stroke-width=\"3\" stroke-linecap=\"square\"/>\n</svg>\n"
+            },
+            {
+              "id": "190:1543",
+              "name": "Everything you need to specify, install, and maintain Airolam  surfaces with confidence.",
+              "type": "TEXT",
+              "x": 0,
+              "y": 95,
+              "width": 620,
+              "height": 60,
+              "absoluteX": -1339,
+              "absoluteY": 7586.5,
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "fill": "fill_nll9eq",
+              "characters": "Everything you need to specify, install, and maintain Airolam \nsurfaces with confidence.",
+              "textAlignHorizontal": "LEFT",
+              "textAlignVertical": "TOP",
+              "textStyle": "text_1q3r6bs"
+            }
+          ]
+        },
+        {
+          "id": "190:1547",
+          "name": "btn",
+          "type": "FRAME",
+          "x": 757,
+          "y": 53.5,
+          "width": 264,
+          "height": 48,
+          "absoluteX": -582,
+          "absoluteY": 7545,
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 10,
+          "paddingTop": 10,
+          "paddingRight": 24,
+          "paddingBottom": 10,
+          "paddingLeft": 24,
+          "cornerRadius": 2,
+          "cornerRadii": {
+            "topLeft": 2,
+            "topRight": 2,
+            "bottomRight": 2,
+            "bottomLeft": 2
+          },
+          "fill": "fill_1hqb7e0",
+          "stroke": "fill_nll9eq",
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE",
+          "effect": "effect_1pf5v6x",
+          "children": [
+            {
+              "id": "190:1548",
+              "name": "Checkout our Resource Guide",
+              "type": "TEXT",
+              "x": 24,
+              "y": 15.5,
+              "width": 216,
+              "height": 17,
+              "absoluteX": -558,
+              "absoluteY": 7560.5,
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "fill": "fill_nll9eq",
+              "characters": "Checkout our Resource Guide",
+              "textAlignHorizontal": "LEFT",
+              "textAlignVertical": "CENTER",
+              "textStyle": "text_1slkb8g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "240:2458",
+      "name": "Ellipse 11",
+      "type": "ELLIPSE",
+      "x": -59,
+      "y": -28,
+      "width": 335,
+      "height": 335,
+      "absoluteX": -1762,
+      "absoluteY": 7404,
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fill": "fill_1uf1r2n",
+      "stroke": "stroke_1pwhmh2",
+      "strokeWeight": 24,
+      "strokeAlign": "OUTSIDE"
+    }
+  ],
+  "globalVars": {
+    "styles": {
+      "fill_826uwj": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "CROP",
+          "imageHash": "766eee6923ef6bb02c1884d2e9078d955e243728"
+        },
+        {
+          "type": "SOLID",
+          "color": "#001F30D4"
+        },
+        {
+          "type": "PATTERN",
+          "raw": true
+        }
+      ],
+      "fill_nll9eq": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF"
+        }
+      ],
+      "text_19hl30d": {
+        "fontFamily": "Montserrat",
+        "fontStyle": "SemiBold",
+        "fontSize": 38,
+        "lineHeight": {
+          "unit": "PERCENT",
+          "value": 123.00000190734863
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textCase": "TITLE"
+      },
+      "stroke_11wvfxw": [
+        {
+          "type": "SOLID",
+          "color": "#52E6F4"
+        }
+      ],
+      "text_1q3r6bs": {
+        "fontFamily": "Montserrat",
+        "fontStyle": "Medium",
+        "fontSize": 20,
+        "lineHeight": {
+          "unit": "PERCENT",
+          "value": 150
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        }
+      },
+      "fill_1hqb7e0": [
+        {
+          "type": "SOLID",
+          "color": "#0000000F"
+        }
+      ],
+      "effect_1pf5v6x": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 20
+        }
+      ],
+      "text_1slkb8g": {
+        "fontFamily": "Montserrat",
+        "fontStyle": "SemiBold",
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "AUTO"
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        }
+      },
+      "fill_1uf1r2n": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "CROP",
+          "imageHash": "b02f4bc60986ccdf4dcd4aca1bde3cf7764553bd"
+        }
+      ],
+      "stroke_1pwhmh2": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF26"
+        }
+      ]
+    }
+  }
+}

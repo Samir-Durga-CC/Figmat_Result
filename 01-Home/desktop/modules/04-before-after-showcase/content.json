@@ -1,0 +1,68 @@
+{
+  "moduleName": "Before / After Showcase (\"From Surface to Statement\")",
+  "nodeId": "75:141",
+  "figmaLink": "https://www.figma.com/design/mCgliqKAfeWfnM91gCCvRs/Airolam--Copy-?node-id=75-141",
+  "dimensions": { "width": 1460, "height": 840 },
+  "componentType": "Interactive before/after image comparison slider",
+  "background": {
+    "type": "No page-level background image — this module contains its OWN two content images",
+    "note": "Unlike the hero, these images are NOT duplicated in a separate 'banners' asset frame. They are AI-generated renders (named 'ChatGPT Image...') placed directly as the rectangle fills. These ARE the clean source assets."
+  },
+  "textContent": [
+    {
+      "role": "eyebrow-badge",
+      "text": "The Airolam Difference",
+      "font": { "family": "Montserrat", "style": "SemiBold", "size": 14, "textCase": "TITLE" },
+      "color": "#0081C5",
+      "container": { "cornerRadius": 110, "stroke": "1px #0081C5", "backgroundBlur": 4 }
+    },
+    {
+      "role": "heading",
+      "text": "From Surface to Statement",
+      "font": { "family": "Montserrat", "style": "SemiBold", "size": 42, "lineHeight": "123%", "textCase": "TITLE" },
+      "color": "#101010"
+    },
+    {
+      "role": "supporting-copy",
+      "text": "See how Airolam elevates ordinary spaces into bold architectural statements through design and engineering.",
+      "font": { "family": "Montserrat", "style": "Medium", "size": 16, "lineHeight": "150%", "textCase": "TITLE" },
+      "color": "#4E5462",
+      "note": "Positioned top-right, opposite the heading block (space-between)"
+    },
+    {
+      "role": "slider-label-left",
+      "text": "Before",
+      "font": { "family": "Montserrat", "style": "Medium", "size": 12, "letterSpacing": "7%", "textCase": "UPPER" },
+      "color": "#101010",
+      "container": { "cornerRadius": 218, "fill": "#FFFFFF", "backgroundBlur": 20, "dropShadow": "0 0 8px #00000040" }
+    },
+    {
+      "role": "slider-label-right",
+      "text": "After",
+      "note": "Same pill style as 'Before', mirrored to the right side of the image (node 136:159)",
+      "font": { "family": "Montserrat", "style": "Medium", "size": 12, "letterSpacing": "7%", "textCase": "UPPER" }
+    }
+  ],
+  "images": [
+    {
+      "role": "before-image (full-width base layer)",
+      "nodeId": "86:154",
+      "figmaName": "ChatGPT Image Jun 3, 2026, 04_37_51 PM 1",
+      "dimensions": { "width": 1460, "height": 852 },
+      "assetFile": "assets/before-image.webp"
+    },
+    {
+      "role": "after-image (right-half overlay layer, revealed by slider)",
+      "nodeId": "86:155",
+      "figmaName": "ChatGPT Image Jun 3, 2026, 04_46_14 PM 1",
+      "dimensions": { "width": 730, "height": 852 },
+      "note": "Exactly half-width of the before-image and positioned over its right half — this is the 'after' reveal panel of the comparison slider",
+      "assetFile": "assets/after-image.webp"
+    }
+  ],
+  "sliderControl": {
+    "description": "Vertical white divider line (8px stroke, drop shadow) at the horizontal midpoint, with a circular white drag handle (100px dia, drop shadow) containing a left/right double-chevron icon rotated -90deg",
+    "nodeIds": { "dividerLine": "79:733", "handleCircle": "79:734", "handleIcon": "79:736" }
+  },
+  "layout": "Heading row (badge+title left, supporting copy right, space-between) sits above a full-width image comparison slider; 'Before'/'After' pill labels sit in bottom corners of the image, drag handle centered vertically on the image midline."
+}

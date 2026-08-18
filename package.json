@@ -1,0 +1,12 @@
+{
+  "name": "airolam-figma-navigator",
+  "version": "1.0.0",
+  "description": "Local UI to browse the Airolam Figma extraction output (frames, modules, content, skeletons, assets).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

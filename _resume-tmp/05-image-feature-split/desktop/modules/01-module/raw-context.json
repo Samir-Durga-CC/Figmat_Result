@@ -1,0 +1,27 @@
+{
+  "id": "I184:740;182:729",
+  "name": "image 93",
+  "type": "RECTANGLE",
+  "x": 2023,
+  "y": 81,
+  "width": 1531,
+  "height": 723,
+  "absoluteX": -1441,
+  "absoluteY": 4351,
+  "layoutPositioning": "AUTO",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "FIXED",
+  "rotation": -180,
+  "fill": "fill_j4x00h",
+  "globalVars": {
+    "styles": {
+      "fill_j4x00h": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "1d19b3f7e4a74920320b44bc9342e2d5da041ec7"
+        }
+      ]
+    }
+  }
+}

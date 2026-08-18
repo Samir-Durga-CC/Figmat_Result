@@ -1,0 +1,10 @@
+"Frame 1321315638" — 1920x870 (auto-generated from measured geometry)
+======================================================================
+- Frame 1321315638 (FRAME) 1920x870 @ (?,?)
+  - Frame 1321315650 (FRAME) 1460x164 @ (?,?) [row, gap:208, align:CENTER/CENTER]
+    - Unlock your dream Laminates today! (TEXT) 865x164 @ (?,?) "Unlock your dream Laminates today!"
+    - A closer look into the making of surfaces that combine advanced engineering, timeless aesthetics, and global manufacturing excellence. (TEXT) 387x60 @ (?,?) "A closer look into the making of surface…"
+  - Group 48095812 (GROUP) 170x170 @ (?,?)
+    - Ellipse 1 (ELLIPSE) 145x145 @ (?,?)
+    - Ellipse 2 (ELLIPSE) 170x170 @ (?,?)
+    - Polygon 1 (POLYGON) 40x40 @ (?,?)

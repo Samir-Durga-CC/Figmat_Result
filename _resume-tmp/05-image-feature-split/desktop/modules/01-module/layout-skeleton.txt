@@ -1,0 +1,3 @@
+"image 93" — 1531x723 (auto-generated from measured geometry)
+======================================================================
+- image 93 (RECTANGLE) 1531x723 @ (?,?)

@@ -1,0 +1,72 @@
+STATS / TRUST BAR — Layout Skeleton (node 35:1987 | 1920 x 730)
+================================================================================
+
++------------------------------------------------------------------------------+
+|                         [ white background + subtle pattern texture ]         |
+|   (230px L/R padding, 100px T/B padding)                                      |
+|                                                                                |
+|  +----------------------+                                                     |
+|  |  () Made for Europe  |   <- pill badge (outline, #0081C5)                  |
+|  +----------------------+                                                     |
+|                                                                                |
+|  |==========================================================================| |
+|  || "A laminate is only ever as quiet as the room it serves. Ours are      || |
+|  || built for European silence. Every Airolam decor is developed against  || |
+|  || the architectural language of European interiors; Polish oak, Italian || |
+|  || travertine, German engineered lines. We scan, sample, and finish      || |
+|  || every surface to ensure lasting quality and performance for years to  || |
+|  || come. Our European service hub holds inventory close to project      || |
+|  || sites, with sample dispatch in 5-7 working days and full technical   || |
+|  || support in English, Polish and German."                              || |
+|  |==========================================================================| |
+|   ^ body paragraph, 969px wide, right-aligned block (badge sits top-left,      |
+|     paragraph starts further right in the same row — SPACE_BETWEEN)            |
+|                                                                                |
+|                                                                                |
+|  ----------------  +-----------------------+  ----------------               |
+|  (divider line)     |  () Global Networks   |   (divider line)               |
+|  ----------------  +-----------------------+  ----------------               |
+|                    ^ centered pill label between two horizontal rules         |
+|                                                                                |
+|   18        |    600+       |    12+        |    5K         |    100+        |
+|  YEARS OF   |   DECORS IN   |   COMPANY     |   TRUSTED     |   AUTHORISED   |
+| EXPERIENCE  |ACTIVE LIBRARY |    DEPOT      |   DEALERS     |  DISTRIBUTORS  |
+|   |         |     |         |     |         |     |         |                |
+|  (divider) (divider)      (divider)      (divider)                           |
+|   ^ 5-column stat row, evenly spaced, hollow/outlined numbers (85px)          |
+|                                                                                |
++------------------------------------------------------------------------------+
+
+STRUCTURE MAP
+--------------
+Frame 1321315625 (1920x730, white + pattern fill)
+ |
+ |-- Frame 1321315632  (centered content col)
+       |-- Frame 1321315631  (top row: SPACE_BETWEEN)
+       |     |-- badge pill: "Made for Europe"
+       |     |-- body paragraph (969px)
+       |
+       |-- Frame 1321316089  (bottom block)
+             |-- Frame 1171277475  (divider row)
+             |     |-- line --- "Global Networks" pill --- line
+             |
+             |-- Frame 1321315627  (stat row, SPACE_BETWEEN, 5 items)
+                   |-- [18 / Years of experience]
+                   |-- divider
+                   |-- [600+ / Decors in active library]
+                   |-- divider
+                   |-- [12+ / Company Depot]
+                   |-- divider
+                   |-- [5K / Trusted Dealers]
+                   |-- divider
+                   |-- [100+ / Authorised Distributors]
+
+ALIGNMENT NOTES
+---------------
+- Top row: badge (left, hug-width) vs. paragraph (right, fixed 969px) — space-between
+- Middle: full-width divider line broken by centered "Global Networks" pill
+- Bottom: 5 stat blocks evenly spaced across full width, each center-aligned
+  (big outlined number on top, small uppercase label below, thin vertical
+  divider between each pair except after the last)
+- NOTE: a legacy/hidden duplicate stat row exists in Figma with different
+  numbers (14/2008/12+/5K/100+) — ignore it, use the values above only.

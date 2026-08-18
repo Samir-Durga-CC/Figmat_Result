@@ -1,0 +1,132 @@
+{
+  "id": "I184:740;166:687",
+  "name": "Group 1171276716",
+  "type": "GROUP",
+  "x": 709,
+  "y": 206,
+  "width": 846,
+  "height": 192,
+  "absoluteX": -1224,
+  "absoluteY": 4476,
+  "layoutPositioning": "AUTO",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "FIXED",
+  "children": [
+    {
+      "id": "I184:740;166:688",
+      "name": "Frame 1321315748",
+      "type": "FRAME",
+      "x": 985,
+      "y": 206,
+      "width": 570,
+      "height": 192,
+      "absoluteX": -948,
+      "absoluteY": 4476,
+      "layoutMode": "NONE",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "children": [
+        {
+          "id": "I184:740;166:689",
+          "name": "Wood Collection",
+          "type": "TEXT",
+          "x": -198,
+          "y": 14,
+          "width": 669,
+          "height": 182,
+          "absoluteX": -1146,
+          "absoluteY": 4490,
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "fill": "fill_1s3vosi",
+          "characters": "Wood\nCollection",
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "textStyle": "text_10dgr92"
+        }
+      ]
+    },
+    {
+      "id": "I184:740;166:690",
+      "name": "Frame 1321315749",
+      "type": "FRAME",
+      "x": 709,
+      "y": 206,
+      "width": 276,
+      "height": 192,
+      "absoluteX": -1224,
+      "absoluteY": 4476,
+      "layoutMode": "NONE",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "children": [
+        {
+          "id": "I184:740;166:691",
+          "name": "Woodgrain Collection",
+          "type": "TEXT",
+          "x": 78,
+          "y": 14,
+          "width": 741,
+          "height": 182,
+          "absoluteX": -1146,
+          "absoluteY": 4490,
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "fill": "fill_nll9eq",
+          "characters": "Woodgrain Collection",
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "textStyle": "text_10dgr92"
+        }
+      ]
+    }
+  ],
+  "globalVars": {
+    "styles": {
+      "fill_1s3vosi": [
+        {
+          "type": "SOLID",
+          "color": "#000000"
+        }
+      ],
+      "text_10dgr92": {
+        "fontFamily": "Montserrat",
+        "fontStyle": "Medium",
+        "fontSize": 97,
+        "lineHeight": {
+          "unit": "PERCENT",
+          "value": 93.99999976158142
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 3
+        },
+        "textCase": "UPPER"
+      },
+      "fill_nll9eq": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF"
+        }
+      ]
+    }
+  }
+}

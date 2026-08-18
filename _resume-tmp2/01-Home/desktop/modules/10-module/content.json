@@ -1,0 +1,39 @@
+{
+  "moduleName": "Frame 1321315754",
+  "nodeId": "190:1529",
+  "figmaLink": "https://www.figma.com/design/FILE_KEY_UNKNOWN/?node-id=190-1529",
+  "dimensions": {
+    "width": 1460,
+    "height": 277
+  },
+  "status": "draft-auto — role labels are heuristic guesses, verify before relying on them",
+  "background": {
+    "type": "IMAGE",
+    "assetFile": "assets/background.webp",
+    "verifiedClean": false,
+    "note": "Not yet checked against a separate asset-library frame — see figma-page-extraction skill step 3b before trusting this as the final source."
+  },
+  "textContent": [
+    {
+      "role": "label",
+      "text": "Resources",
+      "font": null,
+      "nodeId": "190:1540",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "supporting-copy",
+      "text": "Everything you need to specify, install, and maintain Airolam \nsurfaces with confidence.",
+      "font": null,
+      "nodeId": "190:1543",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "label",
+      "text": "Checkout our Resource Guide",
+      "font": null,
+      "nodeId": "190:1548",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "_generatedBy": "buildAcfSuggestion (design-extractor)",
+  "_acfMode": "free",
+  "_status": "SUGGESTION ONLY — NOT YET REVIEWED OR IMPORTED",
+  "_instructions": "1) Review every field name/type below. 2) Free ACF plugin must be installed (no Pro required). 3) Custom Fields > Tools > Import Field Groups, upload 'acfExport'. Repeaters are flattened to numbered flat fields (card_1_title, card_2_title, …). Does not connect to any live WordPress site.",
+  "acfExport": [
+    {
+      "key": "group_layout_frame_1321315724",
+      "title": "Frame 1321315724 (suggested)",
+      "fields": [
+        {
+          "key": "field_0c4386c128",
+          "label": "Label",
+          "name": "label",
+          "type": "text",
+          "default_value": "We’re on Instagram now!"
+        },
+        {
+          "key": "field_101ac1bd3d",
+          "label": "Label",
+          "name": "label_2",
+          "type": "text",
+          "default_value": "fOLLOW uS"
+        },
+        {
+          "key": "field_eecc34b679",
+          "label": "Label",
+          "name": "label_2_3",
+          "type": "text",
+          "default_value": "@airolamlaminates"
+        }
+      ],
+      "location": [
+        [
+          {
+            "param": "post_type",
+            "operator": "==",
+            "value": "page"
+          }
+        ]
+      ]
+    }
+  ],
+  "fieldCount": 3
+}

@@ -1,0 +1,43 @@
+{
+  "moduleName": "Frame 1321315774",
+  "nodeId": "184:740",
+  "figmaLink": "https://www.figma.com/design/FILE_KEY_UNKNOWN/?node-id=184-740",
+  "dimensions": {
+    "width": 1920,
+    "height": 804
+  },
+  "status": "draft-auto — role labels are heuristic guesses, verify before relying on them",
+  "background": {
+    "type": "none-detected"
+  },
+  "textContent": [
+    {
+      "role": "stat-value",
+      "text": "20 Decors",
+      "font": null,
+      "nodeId": "I184:740;86:312",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "body-copy",
+      "text": "Authentic wood-inspired surfaces that capture the warmth, texture, and natural character of timber with refined precision.",
+      "font": null,
+      "nodeId": "I184:740;86:313",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "label",
+      "text": "Wood\nCollection",
+      "font": null,
+      "nodeId": "I184:740;166:689",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "label",
+      "text": "Woodgrain Collection",
+      "font": null,
+      "nodeId": "I184:740;166:691",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    }
+  ]
+}

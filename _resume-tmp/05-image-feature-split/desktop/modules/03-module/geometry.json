@@ -1,0 +1,51 @@
+{
+  "id": "I184:740;86:305",
+  "name": "Frame 1321315657",
+  "type": "FRAME",
+  "width": 174,
+  "height": 522,
+  "autoLayout": {
+    "direction": "column",
+    "gap": 30,
+    "padding": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "primaryAxisAlign": "MIN",
+    "counterAxisAlign": "MIN",
+    "sizingHorizontal": "FIXED",
+    "sizingVertical": "HUG"
+  },
+  "children": [
+    {
+      "id": "I184:740;86:306",
+      "name": "Rectangle 1492",
+      "type": "RECTANGLE",
+      "width": 174,
+      "height": 108
+    },
+    {
+      "id": "I184:740;86:307",
+      "name": "Rectangle 1490",
+      "type": "RECTANGLE",
+      "width": 174,
+      "height": 108
+    },
+    {
+      "id": "I184:740;86:308",
+      "name": "Rectangle 1491",
+      "type": "RECTANGLE",
+      "width": 174,
+      "height": 108
+    },
+    {
+      "id": "I184:740;86:309",
+      "name": "Rectangle 1493",
+      "type": "RECTANGLE",
+      "width": 174,
+      "height": 108
+    }
+  ]
+}

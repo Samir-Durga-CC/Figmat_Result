@@ -1,0 +1,22 @@
+{
+  "moduleName": "Frame 1321315722",
+  "nodeId": "94:229",
+  "figmaLink": "https://www.figma.com/design/FILE_KEY_UNKNOWN/?node-id=94-229",
+  "dimensions": {
+    "width": 1920,
+    "height": 462
+  },
+  "status": "draft-auto — role labels are heuristic guesses, verify before relying on them",
+  "background": {
+    "type": "none-detected"
+  },
+  "textContent": [
+    {
+      "role": "label",
+      "text": "Our Trusted Suppliers",
+      "font": null,
+      "nodeId": "94:241",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    }
+  ]
+}

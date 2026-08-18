@@ -1,0 +1,97 @@
+{
+  "pageNodeId": "16:1180",
+  "pageName": "01-Home",
+  "variant": "desktop",
+  "acfMode": "free",
+  "generatedAt": "2026-08-17T18:35:35.180Z",
+  "totalModulesFound": 13,
+  "totalModulesScaffolded": 7,
+  "excludedNames": [
+    "Frame 1321315618",
+    "Frame 1321315625",
+    "Group 1171276721",
+    "Group 48095816",
+    "Header",
+    "footer"
+  ],
+  "icons": [],
+  "modules": [
+    {
+      "order": 6,
+      "nodeId": "184:740",
+      "figmaName": "Frame 1321315774",
+      "slug": "06-module",
+      "status": "draft-auto",
+      "assetCount": 5,
+      "hasBackground": false,
+      "textNodeCount": 4,
+      "acfFieldCount": 4
+    },
+    {
+      "order": 7,
+      "nodeId": "121:942",
+      "figmaName": "Connectivity Options",
+      "slug": "07-module",
+      "status": "draft-auto",
+      "assetCount": 9,
+      "hasBackground": false,
+      "textNodeCount": 2,
+      "acfFieldCount": 2
+    },
+    {
+      "order": 8,
+      "nodeId": "57:485",
+      "figmaName": "Frame 1321315638",
+      "slug": "08-module",
+      "status": "draft-auto",
+      "assetCount": 1,
+      "hasBackground": true,
+      "textNodeCount": 2,
+      "acfFieldCount": 3
+    },
+    {
+      "order": 9,
+      "nodeId": "94:229",
+      "figmaName": "Frame 1321315722",
+      "slug": "09-module",
+      "status": "draft-auto",
+      "assetCount": 11,
+      "hasBackground": false,
+      "textNodeCount": 1,
+      "acfFieldCount": 1
+    },
+    {
+      "order": 10,
+      "nodeId": "190:1529",
+      "figmaName": "Frame 1321315754",
+      "slug": "10-module",
+      "status": "draft-auto",
+      "assetCount": 2,
+      "hasBackground": true,
+      "textNodeCount": 3,
+      "acfFieldCount": 4
+    },
+    {
+      "order": 11,
+      "nodeId": "60:502",
+      "figmaName": "client say",
+      "slug": "11-module",
+      "status": "draft-auto",
+      "assetCount": 1,
+      "hasBackground": false,
+      "textNodeCount": 0,
+      "acfFieldCount": 0
+    },
+    {
+      "order": 12,
+      "nodeId": "99:422",
+      "figmaName": "Frame 1321315724",
+      "slug": "12-module",
+      "status": "draft-auto",
+      "assetCount": 6,
+      "hasBackground": false,
+      "textNodeCount": 3,
+      "acfFieldCount": 3
+    }
+  ]
+}

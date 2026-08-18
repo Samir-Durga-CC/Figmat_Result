@@ -1,0 +1,78 @@
+{
+  "id": "57:485",
+  "name": "Frame 1321315638",
+  "type": "FRAME",
+  "width": 1920,
+  "height": 870,
+  "children": [
+    {
+      "id": "60:549",
+      "name": "Frame 1321315650",
+      "type": "FRAME",
+      "width": 1460,
+      "height": 164,
+      "autoLayout": {
+        "direction": "row",
+        "gap": 208,
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "sizingHorizontal": "HUG",
+        "sizingVertical": "HUG"
+      },
+      "children": [
+        {
+          "id": "57:489",
+          "name": "Unlock your dream Laminates today!",
+          "type": "TEXT",
+          "width": 865,
+          "height": 164,
+          "text": "Unlock your dream Laminates today!"
+        },
+        {
+          "id": "57:491",
+          "name": "A closer look into the making of surfaces that combine advanced engineering, timeless aesthetics, and global manufacturing excellence.",
+          "type": "TEXT",
+          "width": 387,
+          "height": 60,
+          "text": "A closer look into the making of surfaces that combine advanced engineering, timeless aesthetics, and global manufacturing excellence."
+        }
+      ]
+    },
+    {
+      "id": "57:497",
+      "name": "Group 48095812",
+      "type": "GROUP",
+      "width": 170,
+      "height": 170,
+      "children": [
+        {
+          "id": "57:493",
+          "name": "Ellipse 1",
+          "type": "ELLIPSE",
+          "width": 145,
+          "height": 145
+        },
+        {
+          "id": "57:494",
+          "name": "Ellipse 2",
+          "type": "ELLIPSE",
+          "width": 170,
+          "height": 170
+        },
+        {
+          "id": "57:496",
+          "name": "Polygon 1",
+          "type": "POLYGON",
+          "width": 40,
+          "height": 40
+        }
+      ]
+    }
+  ]
+}

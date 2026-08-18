@@ -1,0 +1,20 @@
+"Frame 1321315774" — 1920x804 (auto-generated from measured geometry)
+======================================================================
+- Frame 1321315774 (INSTANCE) 1920x804 @ (?,?)
+  - Rectangle 1489 (RECTANGLE) 985x522 @ (?,?)
+  - image 93 (RECTANGLE) 1531x723 @ (?,?)
+  - Frame 1321315657 (FRAME) 174x522 @ (?,?) [column, gap:30, align:MIN/MIN]
+    - Rectangle 1492 (RECTANGLE) 174x108 @ (?,?)
+    - Rectangle 1490 (RECTANGLE) 174x108 @ (?,?)
+    - Rectangle 1491 (RECTANGLE) 174x108 @ (?,?)
+    - Rectangle 1493 (RECTANGLE) 174x108 @ (?,?)
+  - Frame 1321315658 (FRAME) 552x146 @ (?,?) [column, gap:25, align:MIN/MIN]
+    - Frame 1321315620 (FRAME) 112x37 @ (?,?) [row, gap:10, align:CENTER/CENTER]
+      - 20 Decors (TEXT) 72x17 @ (?,?) "20 Decors"
+    - Authentic wood-inspired surfaces that capture the warmth, texture, and natural character of timber with refined precision. (TEXT) 552x84 @ (?,?) "Authentic wood-inspired surfaces that ca…"
+  - Group 1171276716 (GROUP) 846x192 @ (?,?)
+    - Frame 1321315748 (FRAME) 570x192 @ (?,?)
+      - Wood Collection (TEXT) 669x182 @ (?,?) "Wood
+Collection"
+    - Frame 1321315749 (FRAME) 276x192 @ (?,?)
+      - Woodgrain Collection (TEXT) 741x182 @ (?,?) "Woodgrain Collection"

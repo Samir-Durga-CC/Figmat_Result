@@ -1,0 +1,36 @@
+{
+  "moduleName": "Frame 1321315724",
+  "nodeId": "99:422",
+  "figmaLink": "https://www.figma.com/design/FILE_KEY_UNKNOWN/?node-id=99-422",
+  "dimensions": {
+    "width": 1920,
+    "height": 477
+  },
+  "status": "draft-auto — role labels are heuristic guesses, verify before relying on them",
+  "background": {
+    "type": "none-detected"
+  },
+  "textContent": [
+    {
+      "role": "label",
+      "text": "We’re on Instagram now!",
+      "font": null,
+      "nodeId": "99:426",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "label",
+      "text": "fOLLOW uS",
+      "font": null,
+      "nodeId": "99:425",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "label",
+      "text": "@airolamlaminates",
+      "font": null,
+      "nodeId": "142:892",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    }
+  ]
+}

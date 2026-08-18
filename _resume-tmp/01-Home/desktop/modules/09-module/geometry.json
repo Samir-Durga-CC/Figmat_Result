@@ -1,0 +1,253 @@
+{
+  "id": "94:229",
+  "name": "Frame 1321315722",
+  "type": "FRAME",
+  "width": 1920,
+  "height": 462,
+  "autoLayout": {
+    "direction": "column",
+    "gap": 10,
+    "padding": {
+      "top": 100,
+      "right": 0,
+      "bottom": 100,
+      "left": 0
+    },
+    "primaryAxisAlign": "MIN",
+    "counterAxisAlign": "MIN",
+    "sizingHorizontal": "FIXED",
+    "sizingVertical": "HUG"
+  },
+  "children": [
+    {
+      "id": "94:244",
+      "name": "Frame 1321315723",
+      "type": "FRAME",
+      "width": 1920,
+      "height": 262,
+      "autoLayout": {
+        "direction": "column",
+        "gap": 60,
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "sizingHorizontal": "FILL",
+        "sizingVertical": "HUG"
+      },
+      "children": [
+        {
+          "id": "94:241",
+          "name": "Our Trusted Suppliers",
+          "type": "TEXT",
+          "width": 1920,
+          "height": 52,
+          "text": "Our Trusted Suppliers"
+        },
+        {
+          "id": "99:508",
+          "name": "Frame 1321315649",
+          "type": "FRAME",
+          "width": 1920,
+          "height": 150,
+          "autoLayout": {
+            "direction": "row",
+            "gap": 24,
+            "padding": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "primaryAxisAlign": "CENTER",
+            "counterAxisAlign": "CENTER",
+            "sizingHorizontal": "FIXED",
+            "sizingVertical": "HUG"
+          },
+          "children": [
+            {
+              "id": "99:511",
+              "name": "Frame 1321315648",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:512",
+                  "name": "image 75",
+                  "type": "RECTANGLE",
+                  "width": 160,
+                  "height": 34
+                }
+              ]
+            },
+            {
+              "id": "99:513",
+              "name": "Frame 1321315649",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:514",
+                  "name": "image 76",
+                  "type": "RECTANGLE",
+                  "width": 126,
+                  "height": 79
+                }
+              ]
+            },
+            {
+              "id": "99:515",
+              "name": "Frame 1321315650",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:516",
+                  "name": "image 77",
+                  "type": "RECTANGLE",
+                  "width": 156,
+                  "height": 64
+                }
+              ]
+            },
+            {
+              "id": "99:517",
+              "name": "Frame 1321315651",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:518",
+                  "name": "image 78",
+                  "type": "RECTANGLE",
+                  "width": 118,
+                  "height": 74
+                }
+              ]
+            },
+            {
+              "id": "99:509",
+              "name": "Frame 1321315647",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:510",
+                  "name": "image 74",
+                  "type": "RECTANGLE",
+                  "width": 130,
+                  "height": 90
+                }
+              ]
+            },
+            {
+              "id": "99:521",
+              "name": "Frame 1321315654",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:522",
+                  "name": "image 79",
+                  "type": "RECTANGLE",
+                  "width": 111,
+                  "height": 62
+                }
+              ]
+            },
+            {
+              "id": "99:523",
+              "name": "Frame 1321315652",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:524",
+                  "name": "image 80",
+                  "type": "RECTANGLE",
+                  "width": 166,
+                  "height": 69
+                }
+              ]
+            },
+            {
+              "id": "99:525",
+              "name": "Frame 1321315655",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:526",
+                  "name": "image 82",
+                  "type": "RECTANGLE",
+                  "width": 170,
+                  "height": 64
+                }
+              ]
+            },
+            {
+              "id": "99:519",
+              "name": "Frame 1321315653",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:520",
+                  "name": "image 81",
+                  "type": "RECTANGLE",
+                  "width": 90,
+                  "height": 82
+                }
+              ]
+            },
+            {
+              "id": "99:527",
+              "name": "Frame 1321315656",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:528",
+                  "name": "image 83",
+                  "type": "RECTANGLE",
+                  "width": 138,
+                  "height": 69
+                }
+              ]
+            },
+            {
+              "id": "99:529",
+              "name": "Frame 1321315657",
+              "type": "FRAME",
+              "width": 230,
+              "height": 150,
+              "children": [
+                {
+                  "id": "99:530",
+                  "name": "image 84",
+                  "type": "RECTANGLE",
+                  "width": 143,
+                  "height": 54
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

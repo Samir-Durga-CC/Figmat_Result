@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Airolam — Design Inspector</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- ===== GRID VIEW ===== -->
+  <div id="view-grid" class="view">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">AL</span>
+        <div class="brand-text">
+          <span class="brand-title">Airolam</span>
+          <span class="brand-sub">Design Inspector</span>
+        </div>
+      </div>
+      <div class="topbar-status">
+        <span class="dot" id="liveDot"></span>
+        <span id="liveLabel">watching folder</span>
+      </div>
+    </header>
+
+    <main class="grid-wrap">
+      <div class="grid-heading">
+        <h1>Frames</h1>
+        <p>Every top-level page pulled from the Figma file. Drop a new frame folder into <code>Figma_Result/</code> and it shows up here on refresh.</p>
+      </div>
+      <div id="frameGrid" class="frame-grid"></div>
+    </main>
+  </div>
+
+  <!-- ===== DETAIL VIEW (PPT-style) ===== -->
+  <div id="view-detail" class="view" hidden>
+    <header class="detail-topbar">
+      <button id="backBtn" class="back-btn" title="Back to all frames">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Frames
+      </button>
+      <div class="detail-title">
+        <span id="detailFrameName">—</span>
+      </div>
+      <div class="detail-figma-link" id="detailFigmaLink"></div>
+    </header>
+
+    <div class="detail-body">
+      <aside class="sidebar" id="sidebar"></aside>
+
+      <section class="stage">
+        <div class="stage-preview" id="stagePreview" hidden>
+          <button class="stage-preview-expand" id="stagePreviewExpand" title="Enlarge preview">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M9 3H3v6M15 3h6v6M9 21H3v-6M15 21h6v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <img id="stagePreviewImg" src="" alt="Module preview" />
+        </div>
+
+        <div class="stage-head">
+          <div class="stage-titles">
+            <h2 id="moduleTitle">—</h2>
+            <span id="moduleNode" class="mono muted"></span>
+          </div>
+          <div class="tabs" id="tabs">
+            <button class="tab active" data-tab="content">Content</button>
+            <button class="tab" data-tab="style">Style</button>
+            <button class="tab" data-tab="skeleton">Skeleton</button>
+            <button class="tab" data-tab="raw">Raw JSON</button>
+          </div>
+        </div>
+
+        <div class="stage-toolbar">
+          <button class="copy-all-btn" id="copyAllBtn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><rect x="9" y="9" width="12" height="12" rx="2" stroke="currentColor" stroke-width="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" stroke="currentColor" stroke-width="2"/></svg>
+            <span id="copyAllLabel">Copy all</span>
+          </button>
+        </div>
+
+        <div class="stage-scroll">
+          <div id="panel-content" class="panel"></div>
+          <div id="panel-style" class="panel" hidden></div>
+          <div id="panel-skeleton" class="panel" hidden></div>
+          <div id="panel-raw" class="panel" hidden></div>
+        </div>
+
+        <div class="assets-strip" id="assetsStrip" hidden>
+          <div class="assets-strip-label">Assets</div>
+          <div class="assets-track" id="assetsTrack"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

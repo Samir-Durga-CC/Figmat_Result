@@ -1,0 +1,3 @@
+"Rectangle 1489" — 985x522 (auto-generated from measured geometry)
+======================================================================
+- Rectangle 1489 (RECTANGLE) 985x522 @ (?,?)

@@ -1,0 +1,183 @@
+{
+  "id": "99:422",
+  "name": "Frame 1321315724",
+  "type": "FRAME",
+  "width": 1920,
+  "height": 477,
+  "children": [
+    {
+      "id": "99:439",
+      "name": "Frame 1321315726",
+      "type": "FRAME",
+      "width": 2168,
+      "height": 446,
+      "autoLayout": {
+        "direction": "column",
+        "gap": 39,
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "sizingHorizontal": "FIXED",
+        "sizingVertical": "HUG"
+      },
+      "children": [
+        {
+          "id": "99:423",
+          "name": "Frame 1321315721",
+          "type": "FRAME",
+          "width": 760,
+          "height": 37,
+          "autoLayout": {
+            "direction": "row",
+            "gap": 12,
+            "padding": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "primaryAxisAlign": "CENTER",
+            "counterAxisAlign": "CENTER",
+            "sizingHorizontal": "HUG",
+            "sizingVertical": "HUG"
+          },
+          "children": [
+            {
+              "id": "99:426",
+              "name": "We’re on Instagram now!",
+              "type": "TEXT",
+              "width": 345,
+              "height": 32,
+              "text": "We’re on Instagram now!"
+            },
+            {
+              "id": "99:424",
+              "name": "Frame 1321315620",
+              "type": "FRAME",
+              "width": 130,
+              "height": 37,
+              "autoLayout": {
+                "direction": "row",
+                "gap": 10,
+                "padding": {
+                  "top": 10,
+                  "right": 20,
+                  "bottom": 10,
+                  "left": 20
+                },
+                "primaryAxisAlign": "CENTER",
+                "counterAxisAlign": "CENTER",
+                "sizingHorizontal": "HUG",
+                "sizingVertical": "HUG"
+              },
+              "children": [
+                {
+                  "id": "99:425",
+                  "name": "fOLLOW uS",
+                  "type": "TEXT",
+                  "width": 90,
+                  "height": 17,
+                  "text": "fOLLOW uS"
+                }
+              ]
+            },
+            {
+              "id": "142:892",
+              "name": "@airolamlaminates",
+              "type": "TEXT",
+              "width": 261,
+              "height": 32,
+              "text": "@airolamlaminates"
+            }
+          ]
+        },
+        {
+          "id": "99:430",
+          "name": "Frame 1321315725",
+          "type": "FRAME",
+          "width": 2168,
+          "height": 370,
+          "autoLayout": {
+            "direction": "row",
+            "gap": 17,
+            "padding": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "primaryAxisAlign": "MIN",
+            "counterAxisAlign": "CENTER",
+            "sizingHorizontal": "FILL",
+            "sizingVertical": "HUG"
+          },
+          "children": [
+            {
+              "id": "99:428",
+              "name": "Rectangle 1494",
+              "type": "RECTANGLE",
+              "width": 350,
+              "height": 370
+            },
+            {
+              "id": "99:429",
+              "name": "Rectangle 1495",
+              "type": "RECTANGLE",
+              "width": 350,
+              "height": 370
+            },
+            {
+              "id": "99:431",
+              "name": "Rectangle 1496",
+              "type": "RECTANGLE",
+              "width": 350,
+              "height": 370
+            },
+            {
+              "id": "111:139",
+              "name": "Group 1171276712",
+              "type": "GROUP",
+              "width": 350,
+              "height": 370,
+              "children": [
+                {
+                  "id": "99:435",
+                  "name": "Rectangle 1498",
+                  "type": "RECTANGLE",
+                  "width": 350,
+                  "height": 370
+                },
+                {
+                  "id": "111:140",
+                  "name": "instagram [Neaticons]",
+                  "type": "FRAME",
+                  "width": 46,
+                  "height": 46
+                }
+              ]
+            },
+            {
+              "id": "99:437",
+              "name": "Rectangle 1499",
+              "type": "RECTANGLE",
+              "width": 350,
+              "height": 370
+            },
+            {
+              "id": "99:440",
+              "name": "Rectangle 1500",
+              "type": "RECTANGLE",
+              "width": 350,
+              "height": 370
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

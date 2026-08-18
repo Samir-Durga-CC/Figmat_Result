@@ -1,0 +1,20 @@
+"Connectivity Options" — 1920x1012 (auto-generated from measured geometry)
+======================================================================
+- Connectivity Options (FRAME) 1920x1012 @ (?,?) [column, gap:10, align:MIN/MIN]
+  - Frame 1321315717 (FRAME) 1461x812 @ (?,?) [column, gap:60, align:CENTER/CENTER]
+    - Frame 1321315634 (FRAME) 743x173 @ (?,?) [column, gap:20, align:MIN/CENTER]
+      - Frame 1321315633 (FRAME) 722x103 @ (?,?) [column, gap:14, align:MIN/CENTER]
+        - Frame 1321315620 (FRAME) 141x37 @ (?,?) [row, gap:10, align:CENTER/CENTER]
+        - Where Airolam lives. (TEXT) 722x52 @ (?,?) "Where Airolam lives."
+      - From the hush of a private kitchen to the wear of a hospital corridor Airolam surfaces hold the room together. (TEXT) 743x50 @ (?,?) "From the hush of a private kitchen to th…"
+    - Frame 1321315718 (FRAME) 1461x579 @ (?,?) [row, gap:25, align:MIN/MIN]
+      - Group 1171276713 (GROUP) 3931x579 @ (?,?)
+        - 01 (INSTANCE) 419x529 @ (?,?)
+        - 02 (INSTANCE) 419x529 @ (?,?)
+        - 03 (INSTANCE) 419x529 @ (?,?)
+        - 04 (INSTANCE) 419x529 @ (?,?)
+        - 05 (INSTANCE) 419x529 @ (?,?)
+        - 06 (INSTANCE) 419x529 @ (?,?)
+        - 07 (INSTANCE) 419x529 @ (?,?)
+        - 08 (INSTANCE) 419x529 @ (?,?)
+        - 09 (INSTANCE) 419x529 @ (?,?)

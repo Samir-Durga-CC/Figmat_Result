@@ -1,0 +1,23 @@
+{
+  "_generatedBy": "buildAcfSuggestion (design-extractor)",
+  "_acfMode": "free",
+  "_status": "SUGGESTION ONLY — NOT YET REVIEWED OR IMPORTED",
+  "_instructions": "1) Review every field name/type below. 2) Free ACF plugin must be installed (no Pro required). 3) Custom Fields > Tools > Import Field Groups, upload 'acfExport'. Repeaters are flattened to numbered flat fields (card_1_title, card_2_title, …). Does not connect to any live WordPress site.",
+  "acfExport": [
+    {
+      "key": "group_layout_client_say",
+      "title": "client say (suggested)",
+      "fields": [],
+      "location": [
+        [
+          {
+            "param": "post_type",
+            "operator": "==",
+            "value": "page"
+          }
+        ]
+      ]
+    }
+  ],
+  "fieldCount": 0
+}

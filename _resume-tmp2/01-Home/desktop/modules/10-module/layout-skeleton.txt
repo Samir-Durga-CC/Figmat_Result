@@ -1,0 +1,11 @@
+"Frame 1321315754" — 1460x277 (auto-generated from measured geometry)
+======================================================================
+- Frame 1321315754 (FRAME) 1460x277 @ (?,?)
+  - Frame 1321315760 (FRAME) 1021x155 @ (?,?) [row, gap:129, align:MIN/CENTER]
+    - Frame 1321315755 (FRAME) 628x155 @ (?,?) [column, gap:24, align:MIN/MIN]
+      - Resources (TEXT) 628x47 @ (?,?) "Resources"
+      - Vector 64 (VECTOR) 137x0 @ (?,?)
+      - Everything you need to specify, install, and maintain Airolam  surfaces with confidence. (TEXT) 620x60 @ (?,?) "Everything you need to specify, install,…"
+    - btn (FRAME) 264x48 @ (?,?) [row, gap:10, align:CENTER/CENTER]
+      - Checkout our Resource Guide (TEXT) 216x17 @ (?,?) "Checkout our Resource Guide"
+  - Ellipse 11 (ELLIPSE) 335x335 @ (?,?)

@@ -1,0 +1,29 @@
+{
+  "moduleName": "Group 1171276716",
+  "nodeId": "I184:740;166:687",
+  "figmaLink": "https://www.figma.com/design/FILE_KEY_UNKNOWN/?node-id=I184-740;166:687",
+  "dimensions": {
+    "width": 846,
+    "height": 192
+  },
+  "status": "draft-auto — role labels are heuristic guesses, verify before relying on them",
+  "background": {
+    "type": "none-detected"
+  },
+  "textContent": [
+    {
+      "role": "label",
+      "text": "Wood\nCollection",
+      "font": null,
+      "nodeId": "I184:740;166:689",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    },
+    {
+      "role": "label",
+      "text": "Woodgrain Collection",
+      "font": null,
+      "nodeId": "I184:740;166:691",
+      "_roleConfidence": "heuristic — verify before treating as final"
+    }
+  ]
+}

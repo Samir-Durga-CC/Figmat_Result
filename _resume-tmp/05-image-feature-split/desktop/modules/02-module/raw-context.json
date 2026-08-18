@@ -1,0 +1,51 @@
+{
+  "id": "I184:740;86:304",
+  "name": "Rectangle 1489",
+  "type": "RECTANGLE",
+  "x": 0,
+  "y": 140,
+  "width": 985,
+  "height": 522,
+  "absoluteX": -1933,
+  "absoluteY": 4410,
+  "layoutPositioning": "AUTO",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "FIXED",
+  "fill": "fill_1nb4ayg",
+  "globalVars": {
+    "styles": {
+      "fill_1nb4ayg": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "c93c38acb456e54ea5e34634d9d405ce7f7aa788"
+        },
+        {
+          "type": "GRADIENT_LINEAR",
+          "gradientStops": [
+            {
+              "position": 0,
+              "color": "#000000"
+            },
+            {
+              "position": 1,
+              "color": "#00000000"
+            }
+          ],
+          "gradientTransform": [
+            [
+              -1,
+              4.127195332456793e-18,
+              1
+            ],
+            [
+              -1.8252440010780776e-17,
+              -0.29808494448661804,
+              0.6490424871444702
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

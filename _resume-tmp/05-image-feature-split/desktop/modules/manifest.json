@@ -1,0 +1,68 @@
+{
+  "pageNodeId": "184:740",
+  "pageName": "05-image-feature-split",
+  "variant": "desktop",
+  "acfMode": "free",
+  "generatedAt": "2026-08-17T18:33:13.355Z",
+  "totalModulesFound": 5,
+  "totalModulesScaffolded": 5,
+  "excludedNames": [],
+  "icons": [],
+  "modules": [
+    {
+      "order": 1,
+      "nodeId": "I184:740;182:729",
+      "figmaName": "image 93",
+      "slug": "01-module",
+      "status": "draft-auto",
+      "assetCount": 1,
+      "hasBackground": true,
+      "textNodeCount": 0,
+      "acfFieldCount": 1
+    },
+    {
+      "order": 2,
+      "nodeId": "I184:740;86:304",
+      "figmaName": "Rectangle 1489",
+      "slug": "02-module",
+      "status": "draft-auto",
+      "assetCount": 1,
+      "hasBackground": true,
+      "textNodeCount": 0,
+      "acfFieldCount": 1
+    },
+    {
+      "order": 3,
+      "nodeId": "I184:740;86:305",
+      "figmaName": "Frame 1321315657",
+      "slug": "03-module",
+      "status": "draft-auto",
+      "assetCount": 4,
+      "hasBackground": false,
+      "textNodeCount": 0,
+      "acfFieldCount": 0
+    },
+    {
+      "order": 4,
+      "nodeId": "I184:740;166:687",
+      "figmaName": "Group 1171276716",
+      "slug": "04-module",
+      "status": "draft-auto",
+      "assetCount": 0,
+      "hasBackground": false,
+      "textNodeCount": 2,
+      "acfFieldCount": 2
+    },
+    {
+      "order": 5,
+      "nodeId": "I184:740;86:310",
+      "figmaName": "Frame 1321315658",
+      "slug": "05-module",
+      "status": "draft-auto",
+      "assetCount": 0,
+      "hasBackground": false,
+      "textNodeCount": 2,
+      "acfFieldCount": 2
+    }
+  ]
+}

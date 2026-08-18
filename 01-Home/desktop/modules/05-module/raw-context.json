@@ -1,0 +1,145 @@
+{
+  "id": "I184:740;86:310",
+  "name": "Frame 1321315658",
+  "type": "FRAME",
+  "x": 1040,
+  "y": 471,
+  "width": 552,
+  "height": 146,
+  "absoluteX": -893,
+  "absoluteY": 4741,
+  "layoutMode": "VERTICAL",
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "MIN",
+  "layoutPositioning": "AUTO",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "HUG",
+  "itemSpacing": 25,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "children": [
+    {
+      "id": "I184:740;86:311",
+      "name": "Frame 1321315620",
+      "type": "FRAME",
+      "x": 0,
+      "y": 0,
+      "width": 112,
+      "height": 37,
+      "absoluteX": -893,
+      "absoluteY": 4741,
+      "layoutMode": "HORIZONTAL",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER",
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "itemSpacing": 10,
+      "paddingTop": 10,
+      "paddingRight": 20,
+      "paddingBottom": 10,
+      "paddingLeft": 20,
+      "cornerRadius": 110,
+      "cornerRadii": {
+        "topLeft": 110,
+        "topRight": 110,
+        "bottomRight": 110,
+        "bottomLeft": 110
+      },
+      "stroke": "stroke_1s3vosi",
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "effect": "effect_uijoj1",
+      "children": [
+        {
+          "id": "I184:740;86:312",
+          "name": "20 Decors",
+          "type": "TEXT",
+          "x": 20,
+          "y": 10,
+          "width": 72,
+          "height": 17,
+          "absoluteX": -873,
+          "absoluteY": 4751,
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "fill": "stroke_1s3vosi",
+          "characters": "20 Decors",
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "CENTER",
+          "textStyle": "text_1dilmo5"
+        }
+      ]
+    },
+    {
+      "id": "I184:740;86:313",
+      "name": "Authentic wood-inspired surfaces that capture the warmth, texture, and natural character of timber with refined precision.",
+      "type": "TEXT",
+      "x": 0,
+      "y": 62,
+      "width": 552,
+      "height": 84,
+      "absoluteX": -893,
+      "absoluteY": 4803,
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "fill": "fill_1lzy1qk",
+      "characters": "Authentic wood-inspired surfaces that capture the warmth, texture, and natural character of timber with refined precision.",
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textStyle": "text_kredoy"
+    }
+  ],
+  "globalVars": {
+    "styles": {
+      "stroke_1s3vosi": [
+        {
+          "type": "SOLID",
+          "color": "#000000"
+        }
+      ],
+      "effect_uijoj1": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 4
+        }
+      ],
+      "text_1dilmo5": {
+        "fontFamily": "Montserrat",
+        "fontStyle": "SemiBold",
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "AUTO"
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textCase": "TITLE"
+      },
+      "fill_1lzy1qk": [
+        {
+          "type": "SOLID",
+          "color": "#4E5462"
+        }
+      ],
+      "text_kredoy": {
+        "fontFamily": "Montserrat",
+        "fontStyle": "Medium",
+        "fontSize": 20,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 28
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        }
+      }
+    }
+  }
+}

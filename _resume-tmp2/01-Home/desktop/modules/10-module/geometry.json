@@ -1,0 +1,116 @@
+{
+  "id": "190:1529",
+  "name": "Frame 1321315754",
+  "type": "FRAME",
+  "width": 1460,
+  "height": 277,
+  "children": [
+    {
+      "id": "332:1016",
+      "name": "Frame 1321315760",
+      "type": "FRAME",
+      "width": 1021,
+      "height": 155,
+      "autoLayout": {
+        "direction": "row",
+        "gap": 129,
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "sizingHorizontal": "HUG",
+        "sizingVertical": "HUG"
+      },
+      "children": [
+        {
+          "id": "190:1546",
+          "name": "Frame 1321315755",
+          "type": "FRAME",
+          "width": 628,
+          "height": 155,
+          "autoLayout": {
+            "direction": "column",
+            "gap": 24,
+            "padding": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "primaryAxisAlign": "MIN",
+            "counterAxisAlign": "MIN",
+            "sizingHorizontal": "FIXED",
+            "sizingVertical": "HUG"
+          },
+          "children": [
+            {
+              "id": "190:1540",
+              "name": "Resources",
+              "type": "TEXT",
+              "width": 628,
+              "height": 47,
+              "text": "Resources"
+            },
+            {
+              "id": "190:1545",
+              "name": "Vector 64",
+              "type": "VECTOR",
+              "width": 137,
+              "height": 0
+            },
+            {
+              "id": "190:1543",
+              "name": "Everything you need to specify, install, and maintain Airolam  surfaces with confidence.",
+              "type": "TEXT",
+              "width": 620,
+              "height": 60,
+              "text": "Everything you need to specify, install, and maintain Airolam \nsurfaces with confidence."
+            }
+          ]
+        },
+        {
+          "id": "190:1547",
+          "name": "btn",
+          "type": "FRAME",
+          "width": 264,
+          "height": 48,
+          "autoLayout": {
+            "direction": "row",
+            "gap": 10,
+            "padding": {
+              "top": 10,
+              "right": 24,
+              "bottom": 10,
+              "left": 24
+            },
+            "primaryAxisAlign": "CENTER",
+            "counterAxisAlign": "CENTER",
+            "sizingHorizontal": "HUG",
+            "sizingVertical": "FIXED"
+          },
+          "children": [
+            {
+              "id": "190:1548",
+              "name": "Checkout our Resource Guide",
+              "type": "TEXT",
+              "width": 216,
+              "height": 17,
+              "text": "Checkout our Resource Guide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "240:2458",
+      "name": "Ellipse 11",
+      "type": "ELLIPSE",
+      "width": 335,
+      "height": 335
+    }
+  ]
+}

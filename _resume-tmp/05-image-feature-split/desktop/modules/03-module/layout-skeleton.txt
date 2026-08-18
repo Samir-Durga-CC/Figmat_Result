@@ -1,0 +1,7 @@
+"Frame 1321315657" — 174x522 (auto-generated from measured geometry)
+======================================================================
+- Frame 1321315657 (FRAME) 174x522 @ (?,?) [column, gap:30, align:MIN/MIN]
+  - Rectangle 1492 (RECTANGLE) 174x108 @ (?,?)
+  - Rectangle 1490 (RECTANGLE) 174x108 @ (?,?)
+  - Rectangle 1491 (RECTANGLE) 174x108 @ (?,?)
+  - Rectangle 1493 (RECTANGLE) 174x108 @ (?,?)

@@ -1,0 +1,765 @@
+{
+  "id": "94:229",
+  "name": "Frame 1321315722",
+  "type": "FRAME",
+  "x": 0,
+  "y": 6970,
+  "width": 1920,
+  "height": 462,
+  "absoluteX": -1933,
+  "absoluteY": 6970,
+  "layoutMode": "VERTICAL",
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "MIN",
+  "layoutPositioning": "AUTO",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "HUG",
+  "itemSpacing": 10,
+  "paddingTop": 100,
+  "paddingRight": 0,
+  "paddingBottom": 100,
+  "paddingLeft": 0,
+  "children": [
+    {
+      "id": "94:244",
+      "name": "Frame 1321315723",
+      "type": "FRAME",
+      "x": 0,
+      "y": 100,
+      "width": 1920,
+      "height": 262,
+      "absoluteX": -1933,
+      "absoluteY": 7070,
+      "layoutMode": "VERTICAL",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "layoutPositioning": "AUTO",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "itemSpacing": 60,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "children": [
+        {
+          "id": "94:241",
+          "name": "Our Trusted Suppliers",
+          "type": "TEXT",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 52,
+          "absoluteX": -1933,
+          "absoluteY": 7070,
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "fill": "fill_1ozxaev",
+          "characters": "Our Trusted Suppliers",
+          "textAlignHorizontal": "CENTER",
+          "textAlignVertical": "TOP",
+          "textStyle": "text_1kb5s1e"
+        },
+        {
+          "id": "99:508",
+          "name": "Frame 1321315649",
+          "type": "FRAME",
+          "x": 0,
+          "y": 112,
+          "width": 1920,
+          "height": 150,
+          "absoluteX": -1933,
+          "absoluteY": 7182,
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "layoutPositioning": "AUTO",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 24,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "children": [
+            {
+              "id": "99:511",
+              "name": "Frame 1321315648",
+              "type": "FRAME",
+              "x": -425,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": -2358,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:512",
+                  "name": "image 75",
+                  "type": "RECTANGLE",
+                  "x": 35,
+                  "y": 58,
+                  "width": 160,
+                  "height": 34,
+                  "absoluteX": -2323,
+                  "absoluteY": 7240,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_1vi2caq"
+                }
+              ]
+            },
+            {
+              "id": "99:513",
+              "name": "Frame 1321315649",
+              "type": "FRAME",
+              "x": -171,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": -2104,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:514",
+                  "name": "image 76",
+                  "type": "RECTANGLE",
+                  "x": 52,
+                  "y": 36,
+                  "width": 126,
+                  "height": 79,
+                  "absoluteX": -2052,
+                  "absoluteY": 7218,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_t0j7o0"
+                }
+              ]
+            },
+            {
+              "id": "99:515",
+              "name": "Frame 1321315650",
+              "type": "FRAME",
+              "x": 83,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": -1850,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:516",
+                  "name": "image 77",
+                  "type": "RECTANGLE",
+                  "x": 37,
+                  "y": 43,
+                  "width": 156,
+                  "height": 64,
+                  "absoluteX": -1813,
+                  "absoluteY": 7225,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_a9w2r1"
+                }
+              ]
+            },
+            {
+              "id": "99:517",
+              "name": "Frame 1321315651",
+              "type": "FRAME",
+              "x": 337,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": -1596,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:518",
+                  "name": "image 78",
+                  "type": "RECTANGLE",
+                  "x": 56,
+                  "y": 39,
+                  "width": 118,
+                  "height": 74,
+                  "absoluteX": -1540,
+                  "absoluteY": 7221,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_r1irej"
+                }
+              ]
+            },
+            {
+              "id": "99:509",
+              "name": "Frame 1321315647",
+              "type": "FRAME",
+              "x": 591,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": -1342,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:510",
+                  "name": "image 74",
+                  "type": "RECTANGLE",
+                  "x": 59,
+                  "y": 30,
+                  "width": 130,
+                  "height": 90,
+                  "absoluteX": -1283,
+                  "absoluteY": 7212,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_uhnluh"
+                }
+              ]
+            },
+            {
+              "id": "99:521",
+              "name": "Frame 1321315654",
+              "type": "FRAME",
+              "x": 845,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": -1088,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:522",
+                  "name": "image 79",
+                  "type": "RECTANGLE",
+                  "x": 60,
+                  "y": 44,
+                  "width": 111,
+                  "height": 62,
+                  "absoluteX": -1028,
+                  "absoluteY": 7226,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_1tfuk4s"
+                }
+              ]
+            },
+            {
+              "id": "99:523",
+              "name": "Frame 1321315652",
+              "type": "FRAME",
+              "x": 1099,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": -834,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:524",
+                  "name": "image 80",
+                  "type": "RECTANGLE",
+                  "x": 32,
+                  "y": 41,
+                  "width": 166,
+                  "height": 69,
+                  "absoluteX": -802,
+                  "absoluteY": 7223,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_z00pi"
+                }
+              ]
+            },
+            {
+              "id": "99:525",
+              "name": "Frame 1321315655",
+              "type": "FRAME",
+              "x": 1353,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": -580,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:526",
+                  "name": "image 82",
+                  "type": "RECTANGLE",
+                  "x": 30,
+                  "y": 43,
+                  "width": 170,
+                  "height": 64,
+                  "absoluteX": -550,
+                  "absoluteY": 7225,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_sgguyj"
+                }
+              ]
+            },
+            {
+              "id": "99:519",
+              "name": "Frame 1321315653",
+              "type": "FRAME",
+              "x": 1607,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": -326,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:520",
+                  "name": "image 81",
+                  "type": "RECTANGLE",
+                  "x": 70,
+                  "y": 34,
+                  "width": 90,
+                  "height": 82,
+                  "absoluteX": -256,
+                  "absoluteY": 7216,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_1cmswg7"
+                }
+              ]
+            },
+            {
+              "id": "99:527",
+              "name": "Frame 1321315656",
+              "type": "FRAME",
+              "x": 1861,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": -72,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:528",
+                  "name": "image 83",
+                  "type": "RECTANGLE",
+                  "x": 46,
+                  "y": 41,
+                  "width": 138,
+                  "height": 69,
+                  "absoluteX": -26,
+                  "absoluteY": 7223,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_1042vtr"
+                }
+              ]
+            },
+            {
+              "id": "99:529",
+              "name": "Frame 1321315657",
+              "type": "FRAME",
+              "x": 2115,
+              "y": 0,
+              "width": 230,
+              "height": 150,
+              "absoluteX": 182,
+              "absoluteY": 7182,
+              "layoutMode": "NONE",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutPositioning": "AUTO",
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "blendMode": "LUMINOSITY",
+              "cornerRadius": 10,
+              "cornerRadii": {
+                "topLeft": 10,
+                "topRight": 10,
+                "bottomRight": 10,
+                "bottomLeft": 10
+              },
+              "fill": "fill_nll9eq",
+              "stroke": "stroke_eaxkbw",
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "children": [
+                {
+                  "id": "99:530",
+                  "name": "image 84",
+                  "type": "RECTANGLE",
+                  "x": 44,
+                  "y": 48,
+                  "width": 143,
+                  "height": 54,
+                  "absoluteX": 226,
+                  "absoluteY": 7230,
+                  "layoutPositioning": "AUTO",
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "fill": "fill_1i0yjr2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "globalVars": {
+    "styles": {
+      "fill_1ozxaev": [
+        {
+          "type": "SOLID",
+          "color": "#101010"
+        }
+      ],
+      "text_1kb5s1e": {
+        "fontFamily": "Montserrat",
+        "fontStyle": "SemiBold",
+        "fontSize": 42,
+        "lineHeight": {
+          "unit": "PERCENT",
+          "value": 123.00000190734863
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textCase": "TITLE"
+      },
+      "fill_nll9eq": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF"
+        }
+      ],
+      "stroke_eaxkbw": [
+        {
+          "type": "SOLID",
+          "color": "#68A6DA"
+        }
+      ],
+      "fill_1vi2caq": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "d2d98d4b466f3f5ecd83a8ddd08ad7f1df32109b"
+        }
+      ],
+      "fill_t0j7o0": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "b9b35b5b01e31ef335455b1fb12015fa759a5b49"
+        }
+      ],
+      "fill_a9w2r1": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "8ace87ff00c0cd01ba32bd60af8440b1e9dbc833"
+        }
+      ],
+      "fill_r1irej": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "9579c2e3ba2713d29e856b58488d9c1f4e72e553"
+        }
+      ],
+      "fill_uhnluh": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "ad2a8673a48c856a4ce94d7c2ad1f84c38a4df75"
+        }
+      ],
+      "fill_1tfuk4s": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "5d33345040176ed821a0e41669ddbfa62484472d"
+        }
+      ],
+      "fill_z00pi": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "4fc15548e3193ca6f32595e1d15a8eeef04fad09"
+        }
+      ],
+      "fill_sgguyj": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "8cb770a0158c08c826ad88143973970f8f55cf83"
+        }
+      ],
+      "fill_1cmswg7": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "1b172cb68743533c7fc3db86d41d4fe9b74b5b37"
+        }
+      ],
+      "fill_1042vtr": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "69f685fd4f79182e826b8bb9376a798f7e6b2d62"
+        }
+      ],
+      "fill_1i0yjr2": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageHash": "60b36393463a74cf4d0019bea6bca22f9d744153"
+        }
+      ]
+    }
+  }
+}
